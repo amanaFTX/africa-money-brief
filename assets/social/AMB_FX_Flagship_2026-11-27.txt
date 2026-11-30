@@ -10,30 +10,30 @@ USD — Local currency per US$1
 📊 AMB midpoint: ₦1,453.62 | Parallel-buy premium: +4.33%
 
 🇬🇭 GH₵11.8300 (26 Nov)
-🇰🇪 KSh130.0600 (26 Nov)
-🇿🇦 R17.5343 (26 Nov)
+🇰🇪 KSh130.1400 (26 Nov)
+🇿🇦 R17.3544 (27 Nov)
 🇪🇬 E£54.6806 (25 Nov)
 
 GBP — Local currency per £1
 
 🇳🇬 Official: ₦1,821.19 (26 Nov; CBN published selling)
-🇳🇬 Parallel: Buy ₦1,850–1,866 | Sell ₦1,870–1,909
-📊 AMB midpoint: ₦1,873.75 | Parallel-buy premium: +2.02%
+🇳🇬 Parallel: Buy ₦1,845–1,866 | Sell ₦1,870–1,909
+📊 AMB midpoint: ₦1,872.50 | Parallel-buy premium: +1.88%
 
 🇬🇭 GH₵15.5074 (26 Nov)
-🇰🇪 KSh169.8800 (26 Nov)
-🇿🇦 R22.9839 (26 Nov)
+🇰🇪 KSh170.8200 (26 Nov)
+🇿🇦 R22.7733 (27 Nov)
 🇪🇬 E£71.5634 (25 Nov)
 
 EUR — Local currency per €1
 
 🇳🇬 Official: ₦1,524.73 (26 Nov; CBN published selling)
-🇳🇬 Parallel: Buy ₦1,570–1,571 | Sell ₦1,590–1,619
-📊 AMB midpoint: ₦1,587.50 | Parallel-buy premium: +3.00%
+🇳🇬 Parallel: Buy ₦1,560–1,571 | Sell ₦1,590–1,619
+📊 AMB midpoint: ₦1,585.00 | Parallel-buy premium: +2.67%
 
 🇬🇭 GH₵12.9807 (26 Nov)
-🇰🇪 KSh142.3600 (26 Nov)
-🇿🇦 R19.2404 (26 Nov)
+🇰🇪 KSh142.8900 (26 Nov)
+🇿🇦 R19.0300 (27 Nov)
 🇪🇬 E£59.8699 (25 Nov)
 
 NIGERIA MARKET NOTE
@@ -45,18 +45,18 @@ Two independent current-day observations were combined; the ranges preserve corr
 Nigeria’s indicative parallel-buy premiums against the latest CBN selling benchmarks:
 
 • USD: +4.33%
-• EUR: +3.00%
-• GBP: +2.02%
+• EUR: +2.67%
+• GBP: +1.88%
 
 USD carries the widest premium. GBP carries the narrowest.
 
 Cross-market change since the previous Flagship:
 
 • Ghana: the cedi strengthened across USD, GBP and EUR versus the 25 Nov reference; the largest move was against USD (0.17%).
-• Kenya: the shilling was unchanged across USD, GBP and EUR versus the 25 Nov reference (same published figures).
+• Kenya: the shilling weakened across USD, GBP and EUR versus the 25 Nov reference; the largest move was against GBP (0.55%).
+• South Africa: the rand strengthened across USD, GBP and EUR versus the 26 Nov reference; the largest move was against EUR (1.09%).
 
-Official reference dates: Ghana 26 Nov; Kenya 26 Nov; South Africa 26 Nov; Egypt 25 Nov.
-South Africa: 26 Nov figures carried forward with their true effective date.
+Official reference dates: Ghana 26 Nov; Kenya 26 Nov; South Africa 27 Nov; Egypt 25 Nov.
 Egypt: 25 Nov figures carried forward with their true effective date.
 
 SOURCES & METHODOLOGY
