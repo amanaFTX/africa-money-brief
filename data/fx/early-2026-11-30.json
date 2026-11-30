@@ -1,0 +1,105 @@
+{
+ "schema": "amb-fx-early/1",
+ "edition_id": "AMB-FX-EARLY-2026-11-30-v1",
+ "date": "2026-11-30",
+ "edition_type": "Early Look",
+ "status": "Validated — ready to publish",
+ "headline": "Early reference: latest official benchmarks (27 Nov) and two independent Nigeria parallel observations — one timestamped 07:06 WAT today, one dated 29 Nov. Previous close / early; not live opening quotes.",
+ "nigeria": {
+  "USD": {
+   "official_selling_rate": 1367.4529,
+   "official_rate_date": "2026-11-27",
+   "official_basis": "CBN selling rate (NFEM)",
+   "parallel_buy_low": 1450.0,
+   "parallel_buy_high": 1450.0,
+   "parallel_sell_low": 1460.0,
+   "parallel_sell_high": 1465.0,
+   "premium_pct": 6.04,
+   "parallel_observation_count": 2,
+   "parallel_observation_label": "Two independent observations: one updated 07:06 WAT 30 Nov (early); one dated 29 Nov, page refreshed 07:56 WAT 30 Nov (previous close / early)",
+   "value_label": "Previous close / early observations; indicative, not live opening or executable quotes",
+   "range_flag_acknowledged": false,
+   "range_flag_reason": "Within the width threshold; two independent observations retained as extrema."
+  },
+  "GBP": {
+   "official_selling_rate": 1793.4145,
+   "official_rate_date": "2026-11-27",
+   "official_basis": "CBN published selling rate",
+   "parallel_buy_low": 1845.0,
+   "parallel_buy_high": 1860.0,
+   "parallel_sell_low": 1870.0,
+   "parallel_sell_high": 1900.0,
+   "premium_pct": 3.29,
+   "parallel_observation_count": 2,
+   "parallel_observation_label": "Two independent observations: one updated 07:06 WAT 30 Nov (early); one dated 29 Nov, page refreshed 07:56 WAT 30 Nov (previous close / early)",
+   "value_label": "Previous close / early observations; indicative, not live opening or executable quotes",
+   "range_flag_acknowledged": true,
+   "range_flag_reason": "Two independent observations (07:06 WAT 30 Nov early and 29 Nov previous close) differ on the GBP quote by ₦30; both retained as extrema to disclose source and timing dispersion."
+  },
+  "EUR": {
+   "official_selling_rate": 1497.0874,
+   "official_rate_date": "2026-11-27",
+   "official_basis": "CBN published selling rate",
+   "parallel_buy_low": 1560.0,
+   "parallel_buy_high": 1570.0,
+   "parallel_sell_low": 1590.0,
+   "parallel_sell_high": 1620.0,
+   "premium_pct": 4.54,
+   "parallel_observation_count": 2,
+   "parallel_observation_label": "Two independent observations: one updated 07:06 WAT 30 Nov (early); one dated 29 Nov, page refreshed 07:56 WAT 30 Nov (previous close / early)",
+   "value_label": "Previous close / early observations; indicative, not live opening or executable quotes",
+   "range_flag_acknowledged": true,
+   "range_flag_reason": "Two independent observations (07:06 WAT 30 Nov early and 29 Nov previous close) differ on the EUR quote by ₦30; both retained as extrema to disclose source and timing dispersion."
+  }
+ },
+ "nigeria_note": "CBN selling rates are the latest available benchmarks dated 27 Nov (Friday). Nigeria parallel ranges combine two independent observations: one updated 07:06 WAT on 30 Nov and one dated 29 Nov (page refreshed 07:56 WAT on 30 Nov); extrema preserve cross-source dispersion. Aggregated from multiple independent market sources. These are previous close / early observations, not live opening or executable quotes. Premium = parallel buying midpoint ÷ CBN selling rate − 1.",
+ "markets": {
+  "Ghana": {
+   "symbol": "GH₵",
+   "asof": "2026-11-27",
+   "rates": {
+    "USD": 11.84,
+    "GBP": 15.5181,
+    "EUR": 12.9561
+   },
+   "note": "Bank of Ghana interbank mid-rates, 27 Nov; latest dated table on the BoG page at 06:15 WAT 30 Nov."
+  },
+  "Kenya": {
+   "symbol": "KSh",
+   "asof": "2026-11-26",
+   "rates": {
+    "USD": 130.14,
+    "GBP": 170.82,
+    "EUR": 142.89
+   },
+   "note": "CBK Daily KES commercial-banks' average closing rates for the close on 26 Nov, posted 27 Nov (still the latest file at 06:15 WAT 30 Nov). Not a standalone buy or sell quote."
+  },
+  "South Africa": {
+   "symbol": "R",
+   "asof": "2026-11-27",
+   "rates": {
+    "USD": 17.3544,
+    "GBP": 22.7733,
+    "EUR": 19.03
+   },
+   "note": "SARB HomePageRates weighted-average bank rates, 27 Nov; retrieved directly from the official endpoint at 07:58 WAT 30 Nov. True effective date shown."
+  },
+  "Egypt": {
+   "symbol": "E£",
+   "asof": "2026-11-25",
+   "rates": {
+    "USD": 54.6806,
+    "GBP": 71.5634,
+    "EUR": 59.8699
+   },
+   "note": "CARRIED FORWARD: latest verified CBE-attributed official buy/sell mid-rates, 25 Nov; direct CBE retrieval was rejected (Request Rejected) and the true effective date is shown."
+  }
+ },
+ "markets_note": "Latest official reference values with effective dates: Ghana Bank of Ghana interbank mid-rates (27 Nov); Kenya CBK commercial-banks' average closing rates (26 Nov close, posted 27 Nov; not a standalone buy or sell quote); South Africa SARB weighted-average bank rates (27 Nov, directly retrieved); Egypt CBE-attributed official buy/sell mid-rates (25 Nov, carried forward, true date shown).",
+ "verified_at_wat": "2026-11-30T07:58:00+01:00",
+ "nigeria_market_note_short": "2 observations · 07:06 WAT 30 Nov & 29 Nov previous close · not live opening quotes",
+ "nigeria_market_note": "Two independent observations (updated 07:06 WAT on 30 Nov; dated 29 Nov, page refreshed 07:56 WAT) were combined as previous close / early; ranges retain cross-source dispersion and are not live opening or executable quotes.",
+ "method": "premium_pct = (parallel buying midpoint / CBN selling rate - 1) x 100",
+ "parallel_source": "Aggregated from multiple independent market sources.",
+ "official_sources": "Central Bank of Nigeria and national official reference tables"
+}
