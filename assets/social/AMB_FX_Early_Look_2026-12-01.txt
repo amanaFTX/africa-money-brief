@@ -1,0 +1,44 @@
+🌍 AFRICA MONEY BRIEF | FX EARLY LOOK
+📅 Tuesday, 1 December 2026 · pre-market
+
+Current-day early observations and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
+
+🇳🇬 NIGERIA
+• USD: ₦1,381.29 (30 Nov; CBN NFEM) +1.01% vs 27 Nov
+• GBP: ₦1,801.06 (30 Nov; CBN published selling) +0.43% vs 27 Nov
+• EUR: ₦1,504.36 (30 Nov; CBN published selling) +0.49% vs 27 Nov
+
+Nigeria parallel-market observations (current-day early; not live opening quotes):
+• USD: Buy ₦1,450–1,451 | Sell ₦1,460–1,466 | AMB midpoint ₦1,456.75 | Parallel-buy premium +5.01%
+• GBP: Buy ₦1,850–1,889 | Sell ₦1,870–1,908 | AMB midpoint ₦1,879.25 | Parallel-buy premium +3.80%
+• EUR: Buy ₦1,550–1,577 | Sell ₦1,570–1,620 | AMB midpoint ₦1,579.25 | Parallel-buy premium +3.93%
+
+Aggregated from multiple independent market sources. Three independent current-day observations updated 01:06, 07:00 and 07:50 WAT on 1 Dec; verified 07:58 WAT. GBP and EUR show material cross-source dispersion; the ranges preserve it rather than force a single quote.
+
+🇬🇭 GHANA (30 Nov)
+US$1 = GH₵11.9000 | £1 = GH₵15.5016 | €1 = GH₵12.9514
+Bank of Ghana interbank mid-rates; the cedi was softer by 0.51% against the US dollar versus the 27 Nov reference.
+
+🇰🇪 KENYA (1 Dec)
+US$1 = KSh130.0900 | £1 = KSh169.6000 | €1 = KSh141.7200
+CBK commercial-banks’ average closing rates (not a standalone buy or sell quote). USD/KES -0.02% versus the 30 Nov reference.
+
+🇿🇦 SOUTH AFRICA (30 Nov)
+US$1 = R17.4035 | £1 = R22.7507 | €1 = R19.0003
+SARB HomePageRates weighted-average bank rates, 30 Nov; retrieved directly from the official endpoint at 07:56 WAT 1 Dec.
+
+🇪🇬 EGYPT (30 Nov)
+US$1 = E£54.4256 | £1 = E£71.0771 | €1 = E£59.3593
+Midpoints of CBE official buy/sell rates dated 30 Nov: USD 54.3560/54.4951, GBP 70.9781/71.1761, EUR 59.2807/59.4379; CBE's indexed official table was independently recovered at 07:55 WAT 1 Dec.
+
+SOURCES & METHODOLOGY
+
+Official rates: latest available central-bank reference rates (CBN, Bank of Ghana, CBK, SARB, CBE), with effective dates indicated. Ghana and Egypt figures are midpoints of published buy/sell rates.
+
+Nigeria parallel-market rates: Aggregated from multiple independent market sources; current-day early observations are explicitly time-labeled and are not live opening quotes.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice. The Flagship edition follows after verification.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets
