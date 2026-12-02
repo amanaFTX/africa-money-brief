@@ -1,0 +1,39 @@
+🌍 AFRICA MONEY BRIEF | FX EARLY LOOK
+📅 Wednesday, 2 December 2026 · pre-market
+
+Previous-close and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
+
+🇳🇬 NIGERIA
+• USD: ₦1,380.55 (1 Dec; CBN NFEM) -0.05% vs 30 Nov
+• GBP: ₦1,805.03 (1 Dec; CBN published selling) +0.22% vs 30 Nov
+• EUR: ₦1,507.44 (1 Dec; CBN published selling) +0.20% vs 30 Nov
+
+Parallel-market ranges are withheld this morning: fewer than two independent current observations could be verified, so no premium is shown.
+
+🇬🇭 GHANA (1 Dec)
+US$1 = GH₵11.9100 | £1 = GH₵15.5206 | €1 = GH₵12.9581
+Bank of Ghana interbank mid-rates; the cedi was softer by 0.08% against the US dollar versus the 30 Nov reference.
+
+🇰🇪 KENYA (1 Dec)
+US$1 = KSh130.0900 | £1 = KSh169.6000 | €1 = KSh141.7200
+CBK commercial-banks’ average closing rates (not a standalone buy or sell quote).
+
+🇿🇦 SOUTH AFRICA (30 Nov)
+US$1 = R17.4035 | £1 = R22.7507 | €1 = R19.0003
+Latest verified SARB HomePageRates weighted-average bank rates, 30 Nov; carried forward because the SARB endpoint was unreachable at 06:20 WAT 2 Dec. Not a 2 Dec value.
+
+🇪🇬 EGYPT (30 Nov)
+US$1 = E£54.4256 | £1 = E£71.0771 | €1 = E£59.3593
+Latest verified midpoints of CBE official buy/sell rates, 30 Nov; carried forward because the CBE site rejected the request at 06:20 WAT 2 Dec. Not a 2 Dec value.
+
+SOURCES & METHODOLOGY
+
+Official rates: latest available central-bank reference rates (CBN, Bank of Ghana, CBK, SARB, CBE), with effective dates indicated. Ghana and Egypt figures are midpoints of published buy/sell rates.
+
+Nigeria parallel-market rates: not published in this edition. When available: Aggregated from multiple independent market sources.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice. The Flagship edition follows after verification.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets
