@@ -1,7 +1,7 @@
 {
  "schema": "amb-real-estate/1",
- "as_of": "2026-11-25",
- "release": "Nigeria review (25 Nov): Lagos and Abuja stay 'collecting'. No new record passed the gates. A Q3 2026 listing-portal market report with per-bed-type yields and listing counts (Abuja 2-bed 7.5%, Lagos 3-bed 7.2%) was read but held: its terms require credit by name, which AMB's no-provider-names rule does not allow, its robots.txt could not be checked, and its dates are inconsistent. Knight Frank gives Nigeria-wide yields only (residential 5.5%, office 8.5%), not Lagos or Abuja. Existing Lagos records unchanged",
+ "as_of": "2026-12-02",
+ "release": "Kenya review (2 Dec): HassConsult's Q3 2026 index (5-6 Nov) shows Nairobi suburban asking prices +2.3% and rents +2.7% in the quarter, satellite-town asking prices -0.6% to an average of KSh14.43m (second straight fall) with rents +0.4%; the coverage read gives no Q3 yield, so the Q2 yields stay as published and are labelled Q2. A Cytonn Nairobi residential report with node-level yields (Kilimani 6.3%, Kileleshwa 6.6%, Westlands 6.3%) was read but held: undated, about 170 days old, read only via a model-extracted summary, and its detached-house average (5.3%) differs from HassConsult's 7.4% by more than the 25% gate. Nairobi stays 'collecting'",
  "grades": {
   "A": "Official or transaction-based index",
   "B": "Published research report",
@@ -159,7 +159,7 @@
      "period": "Q2 2026",
      "published": "4 Aug 2026",
      "cross_check": "single",
-     "note": "Gross; average suburban sale price KSh33.1m (+0.9% in quarter); rents +1.4% in quarter. Implied yield from Q1 rent and Q2 price: 7.4%.",
+     "note": "Gross; average suburban sale price KSh33.1m (+0.9% in quarter); rents +1.4% in quarter. Implied yield from Q1 rent and Q2 price: 7.4%. Q3 2026 update (HassConsult, 5-6 Nov 2026): suburban asking prices +2.3%, rents +2.7%; no Q3 yield published in the coverage read, so the Q2 yield is retained.",
      "collected": "2026-10-21"
     },
     {
@@ -171,7 +171,7 @@
      "period": "Q2 2026",
      "published": "4 Aug 2026",
      "cross_check": "single",
-     "note": "Gross; average sale price KSh14.52m (-0.6% in quarter, eight of ten towns fell); rents +1.1% in quarter. Implied yield from Q1 rent and Q2 price: 5.4%.",
+     "note": "Gross; average sale price KSh14.52m (-0.6% in quarter, eight of ten towns fell); rents +1.1% in quarter. Implied yield from Q1 rent and Q2 price: 5.4%. Q3 2026 update (HassConsult, 5-6 Nov 2026): asking prices -0.6% to KSh14.43m (second consecutive fall), rents +0.4%; no Q3 yield published in the coverage read, so the Q2 yield is retained.",
      "collected": "2026-10-21"
     },
     {
@@ -190,7 +190,8 @@
    ],
    "sources": [
     "HassConsult Property Index Q2 2026, as reported by Biashara Leo (5 Aug 2026) and Kenyans.co.ke (4 Aug 2026)",
-    "Knight Frank Africa Office Market Review H1 2026, as reported by Business Daily (9 Sep 2026)"
+    "Knight Frank Africa Office Market Review H1 2026, as reported by Business Daily (9 Sep 2026)",
+    "HassConsult Property Index Q3 2026 (price and rent changes only), as reported by Capital FM (6 Nov 2026) and Kenyans.co.ke (5 Nov 2026)"
    ]
   },
   "johannesburg": {
@@ -504,6 +505,10 @@
   {
    "item": "Abuja neighbourhood rental-income rankings from agents and property blogs (2026)",
    "reason": "Seller or agency marketing with no disclosed sample, method or dates. Not fetched or entered."
+  },
+  {
+   "item": "Cytonn Nairobi Metropolitan Area Residential Report 2026 (Cytonn Weekly #23.2026; node-level apartment yields, e.g. Kilimani 6.3%, Kileleshwa 6.6%, Westlands 6.3%, Rongai 9.8%)",
+   "reason": "No publication date stated (market data to 12 Jun 2026, about 170 days old, past the 120-day stale limit); no sample size or yield definition; the file could not be downloaded here, so figures come from a model-extracted summary with an ambiguous table layout; detached average 5.3% vs HassConsult suburban houses 7.4% is a gap above 25%. Held, not entered."
   }
  ]
 }
