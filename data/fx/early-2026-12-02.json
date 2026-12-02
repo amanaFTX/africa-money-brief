@@ -16,7 +16,7 @@
    "parallel_sell_high": 1466.0,
    "premium_pct": 5.25,
    "parallel_observation_count": 2,
-   "parallel_observation_label": "Two independent observations per currency: one 2 Dec early at 06:06 WAT; the second is GBP current-day at 07:00 WAT and USD/EUR previous close on 1 Dec at 19:00 WAT; verified 08:00 WAT",
+   "parallel_observation_label": "Two independent observations per currency: one 2 Dec early at 06:06 WAT; the second is GBP on 2 Dec at 07:00 WAT and USD/EUR previous close on 1 Dec at 19:00 WAT; verified 08:00 WAT",
    "value_label": "Current-day early plus explicitly labelled previous-close observation; indicative, not executable quotes",
    "range_flag_acknowledged": false,
    "range_flag_reason": "Within the width threshold; two independent observations retained as extrema."
