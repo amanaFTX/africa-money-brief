@@ -200,12 +200,17 @@ def render_early(data):
     prior = json.loads((ROOT / "data/fx/latest.json").read_text(encoding="utf-8"))
     n = data["nigeria"]
     m = data["markets"]
-    current_day_parallel = "current-day" in n["USD"].get("parallel_observation_label", "").lower()
+    observation_label = n["USD"].get("parallel_observation_label", "").lower()
+    current_day_parallel = "current-day" in observation_label
+    previous_close_parallel = "previous close" in observation_label or "previous-close" in observation_label
+    mixed_parallel = current_day_parallel and previous_close_parallel
     lines = [
         "🌍 AFRICA MONEY BRIEF | FX EARLY LOOK",
         f"📅 {edition.strftime('%A, %-d %B %Y')} · pre-market",
         "",
-        (("Current-day early observations and latest-benchmark references" if current_day_parallel else "Previous-close and latest-benchmark references")
+        (("Current-day early and previous-close observations with latest-benchmark references" if mixed_parallel
+          else "Current-day early observations and latest-benchmark references" if current_day_parallel
+          else "Previous-close and latest-benchmark references")
          + " across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date."),
         "",
         "🇳🇬 NIGERIA",
@@ -225,7 +230,7 @@ def render_early(data):
             "the ranges preserve it rather than force a single quote."
             if wide else "The ranges preserve cross-source and location differences rather than force a single quote."
         )
-        label = "current-day early" if current_day_parallel else "previous close / early"
+        label = "current-day early + previous close" if mixed_parallel else "current-day early" if current_day_parallel else "previous close / early"
         lines += ["", f"Nigeria parallel-market observations ({label}; not live opening quotes):"]
         for code in ("USD", "GBP", "EUR"):
             v = n[code]
