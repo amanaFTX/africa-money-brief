@@ -1,0 +1,44 @@
+🌍 AFRICA MONEY BRIEF | FX EARLY LOOK
+📅 Thursday, 3 December 2026 · pre-market
+
+Current-day early observations and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
+
+🇳🇬 NIGERIA
+• USD: ₦1,382.04 (2 Dec; CBN NFEM) +0.11% vs 1 Dec
+• GBP: ₦1,799.42 (2 Dec; CBN published selling) -0.31% vs 1 Dec
+• EUR: ₦1,499.79 (2 Dec; CBN published selling) -0.51% vs 1 Dec
+
+Nigeria parallel-market observations (current-day early; not live opening quotes):
+• USD: Buy ₦1,445–1,457 | Sell ₦1,460–1,467 | AMB midpoint ₦1,457.25 | Parallel-buy premium +4.99%
+• GBP: Buy ₦1,865–1,870 | Sell ₦1,885–1,909 | AMB midpoint ₦1,882.25 | Parallel-buy premium +3.78%
+• EUR: Buy ₦1,565–1,570 | Sell ₦1,585–1,610 | AMB midpoint ₦1,582.50 | Parallel-buy premium +4.51%
+
+Aggregated from multiple independent market sources. Two independent observations: Source A 3 Dec early at 06:08 WAT (current-day early); Source B 2 Dec 16:45 WAT previous close; verified 06:17 WAT. EUR shows material cross-source dispersion; the ranges preserve it rather than force a single quote.
+
+🇬🇭 GHANA (2 Dec)
+US$1 = GH₵11.8300 | £1 = GH₵15.4127 | €1 = GH₵12.8450
+Bank of Ghana interbank mid-rates; the cedi was firmer by 0.67% against the US dollar versus the 1 Dec reference.
+
+🇰🇪 KENYA (2 Dec)
+US$1 = KSh130.1100 | £1 = KSh169.6400 | €1 = KSh141.7600
+CBK commercial-banks’ average closing rates (not a standalone buy or sell quote).
+
+🇿🇦 SOUTH AFRICA (1 Dec)
+US$1 = R17.3128 | £1 = R22.6287 | €1 = R18.8995
+CARRIED FORWARD: SARB HomePageRates weighted-average bank rates dated 1 Dec, the latest verified value. BLOCKED_SOURCE: the SARB endpoint is not reachable from this session (proxy refused), so no newer row was verified. Not a 2 or 3 Dec value.
+
+🇪🇬 EGYPT (30 Nov)
+US$1 = E£54.4256 | £1 = E£71.0771 | €1 = E£59.3593
+CARRIED FORWARD: latest verified midpoints of CBE official buy/sell rates dated 30 Nov: USD 54.3560/54.4951, GBP 70.9781/71.1761, EUR 59.2807/59.4379. BLOCKED_SOURCE: CBE returned 'Request Rejected' at 06:16 WAT 3 Dec. Not a 3 Dec value.
+
+SOURCES & METHODOLOGY
+
+Official rates: latest available central-bank reference rates (CBN, Bank of Ghana, CBK, SARB, CBE), with effective dates indicated. Ghana and Egypt figures are midpoints of published buy/sell rates.
+
+Nigeria parallel-market rates: Aggregated from multiple independent market sources; current-day early observations are explicitly time-labeled and are not live opening quotes.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice. The Flagship edition follows after verification.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets
