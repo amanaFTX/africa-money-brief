@@ -69,7 +69,7 @@
   }
  },
  "markets_note": "Latest official reference values with effective dates: Ghana BoG interbank mid-rates (3 Dec); Kenya CBK commercial-banks' average closing rates (3 Dec; not a standalone buy or sell quote); South Africa SARB weighted-average bank rates (3 Dec, carried forward); Egypt midpoints of CBE official buy/sell rates (2 Dec, carried forward).",
- "verified_at_wat": "2026-12-04T06:20:00+01:00",
+ "verified_at_wat": "2026-12-04T06:16:00+01:00",
  "nigeria_market_note_short": "Parallel range withheld · one observation only · latest CBN benchmark 3 Dec",
  "nigeria_market_note": "Parallel-market ranges are withheld because fewer than two independent current observations were available. CBN selling rates dated 3 Dec are shown as latest available benchmarks.",
  "method": "premium_pct = (parallel buying midpoint / CBN selling rate - 1) x 100",
