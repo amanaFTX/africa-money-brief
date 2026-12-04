@@ -1,6 +1,6 @@
 {
   "schema": "amb-money-rates/1",
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-04",
   "countries": {
     "NG": {
       "name": "Nigeria",
@@ -20,30 +20,30 @@
       },
       "bills": {
         "basis": "discount",
-        "auction": "2026-11-25",
-        "src": "CBN/DMO primary auction, 25 Nov (stop rates as reported by press; official release not retrievable)",
+        "auction": "2026-12-02",
+        "src": "CBN/DMO primary auction, 2 Dec (stop rates as reported by press; official release not retrieved)",
         "src_url": "https://www.dmo.gov.ng/",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 16.0,
-            "prev": 15.4,
-            "alloc": "₦37.14bn allotted of ₦100bn offered"
+            "rate": 16.29,
+            "prev": 16.0,
+            "alloc": "₦41.58bn allotted of ₦100bn offered"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 16.14,
-            "prev": 15.79,
-            "alloc": "₦51.06bn allotted of ₦100bn offered"
+            "rate": 16.35,
+            "prev": 16.14,
+            "alloc": "₦30.90bn allotted of ₦100bn offered"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 16.6,
-            "prev": 15.89,
-            "alloc": "₦625.08bn allotted of ₦400bn offered; ₦794.16bn subscribed"
+            "rate": 16.99,
+            "prev": 16.6,
+            "alloc": "About ₦1.32tn allotted of ₦650bn offered; about ₦1.48tn subscribed"
           }
         ]
       },
@@ -125,7 +125,7 @@
             "terms": "From UBA’s November 2026 service charges and rates guide"
           }
         ],
-        "note": "These pages state no effective date; the date shown is when AMB checked them. Fixed deposits: Stanbic IBTC and others quote on request. Interest is subject to 10% withholding tax."
+        "note": "These pages state no effective date; the date shown is when AMB last checked them (they were not re-checked on 4 Dec). Fixed deposits: Stanbic IBTC and others quote on request. Interest is subject to 10% withholding tax."
       }
     },
     "GH": {
@@ -140,67 +140,67 @@
         "src": "Bank of Ghana MPC press release, November 2026"
       },
       "inflation": {
-        "rate": 5.5,
-        "period": "Oct 2026",
-        "src": "Bank of Ghana MPC press release (Ghana Statistical Service data)"
+        "rate": 5.4,
+        "period": "Nov 2026",
+        "src": "Ghana Statistical Service release, 2 Dec (as reported)"
       },
       "bills": {
         "basis": "interest",
-        "auction": "2026-11-20",
-        "src": "Bank of Ghana tender notice BG/FMD/2026/57, tender 2034 of 20 Nov (issue date 23 Nov)",
-        "src_url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Auctresults-2034.pdf",
+        "auction": "2026-11-27",
+        "src": "Bank of Ghana tender notice BG/FMD/2026/58, tender 2035 of 27 Nov (issue date 30 Nov); the 4 Dec tender notice could not be opened at AMB's check",
+        "src_url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Auctresults-2035.pdf",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 4.5193,
-            "prev": 4.5571,
-            "alloc": "Interest rate (discount rate 4.4688%)"
+            "rate": 4.5405,
+            "prev": 4.5193,
+            "alloc": "Interest rate (discount rate 4.4896%)"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 6.121,
-            "prev": 6.1678,
-            "alloc": "Interest rate (discount rate 5.9392%)"
+            "rate": 6.1065,
+            "prev": 6.121,
+            "alloc": "Interest rate (discount rate 5.9256%)"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 9.4471,
-            "prev": 9.4603,
-            "alloc": "Interest rate (discount rate 8.6316%)"
+            "rate": 9.3994,
+            "prev": 9.4471,
+            "alloc": "Interest rate (discount rate 8.5918%)"
           }
         ]
       },
       "deposits": {
-        "date": "2026-08-31",
+        "date": "2026-10-31",
         "kind": "Banking-system averages",
-        "src": "Bank of Ghana, August 2026",
+        "src": "Bank of Ghana Summary of Economic and Financial Data, November 2026 (October 2026 figures)",
         "rows": [
           {
             "p": "Savings (average)",
-            "detail": "4.10%",
-            "rate": 4.1,
-            "low": 4.1,
+            "detail": "4.00%",
+            "rate": 4.0,
+            "low": 4.0,
             "terms": "System average, not a single bank's offer"
           },
           {
             "p": "3-month deposit (average)",
-            "detail": "8.68%",
-            "rate": 8.68,
-            "low": 8.68,
-            "terms": "System average"
-          },
-          {
-            "p": "6-month deposit (average)",
             "detail": "9.72%",
             "rate": 9.72,
             "low": 9.72,
             "terms": "System average"
+          },
+          {
+            "p": "6-month deposit (average)",
+            "detail": "10.28%",
+            "rate": 10.28,
+            "low": 10.28,
+            "terms": "System average"
           }
         ],
-        "note": "The August 6-month deposit average (9.72%) is above the latest 182-day bill (6.12%)."
+        "note": "The October 6-month deposit average (10.28%) is above the latest 182-day bill (6.11%)."
       }
     },
     "KE": {
@@ -215,14 +215,14 @@
         "src": "CBK MPC press release, 7 Oct 2026"
       },
       "inflation": {
-        "rate": 7.3,
-        "period": "Oct 2026",
-        "src": "KNBS (released 30 Oct), as reported"
+        "rate": 7.6,
+        "period": "Nov 2026",
+        "src": "KNBS November 2026, as reported"
       },
       "bills": {
         "basis": "interest",
         "auction": "2026-11-26",
-        "src": "CBK treasury bills page: 26 Nov auction average rates (value date 30 Nov), shown as previous average rates for the 3 Dec offer",
+        "src": "CBK treasury bills page, checked 27 Nov: 26 Nov auction average rates (value date 30 Nov). The 3 Dec auction result was not retrieved on 4 Dec",
         "src_url": "https://www.centralbank.go.ke/bills-bonds/treasury-bills/",
         "tenors": [
           {
@@ -249,15 +249,15 @@
         ]
       },
       "deposits": {
-        "date": "2026-09-30",
+        "date": "2026-10-31",
         "kind": "Banking-system averages",
-        "src": "CBK commercial banks weighted average rates, September 2026",
+        "src": "CBK commercial banks weighted average rates, October 2026",
         "rows": [
           {
             "p": "Savings (average)",
-            "detail": "3.53%",
-            "rate": 3.53,
-            "low": 3.53,
+            "detail": "3.25%",
+            "rate": 3.25,
+            "low": 3.25,
             "terms": "System average"
           },
           {
@@ -268,7 +268,7 @@
             "terms": "System average"
           }
         ],
-        "note": "Bills pay about 9% against an average savings rate near 3.5%."
+        "note": "Bills pay about 9% against an average savings rate near 3.25%."
       }
     },
     "ZA": {
@@ -332,7 +332,7 @@
       "inflation": {
         "rate": 12.7,
         "period": "Oct 2026 (urban)",
-        "src": "CAPMAS (as reported)"
+        "src": "CAPMAS October 2026 urban headline (as reported)"
       },
       "bills": null,
       "deposits": null
