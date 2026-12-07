@@ -1,0 +1,68 @@
+🌍 AFRICA MONEY BRIEF | FX FLAGSHIP
+📅 Monday, 7 December 2026
+
+Africa’s latest official and parallel-market currency references across Nigeria, Ghana, Kenya, South Africa and Egypt. Each rate carries its effective date.
+
+USD — Local currency per US$1
+
+🇳🇬 Official: ₦1,385.57 (4 Dec; CBN NFEM)
+🇳🇬 Parallel: Not sourced this edition
+📊 AMB midpoint and parallel-buy premium: not computed
+
+🇬🇭 GH₵11.8100 (3 Dec)
+🇰🇪 KSh130.2000 (4 Dec)
+🇿🇦 R17.5053 (4 Dec)
+🇪🇬 E£53.9370 (6 Dec)
+
+GBP — Local currency per £1
+
+🇳🇬 Official: ₦1,794.58 (4 Dec; CBN published selling)
+🇳🇬 Parallel: Not sourced this edition
+📊 AMB midpoint and parallel-buy premium: not computed
+
+🇬🇭 GH₵15.3324 (3 Dec)
+🇰🇪 KSh168.5800 (4 Dec)
+🇿🇦 R22.6720 (4 Dec)
+🇪🇬 E£70.0479 (6 Dec)
+
+EUR — Local currency per €1
+
+🇳🇬 Official: ₦1,496.96 (4 Dec; CBN published selling)
+🇳🇬 Parallel: Not sourced this edition
+📊 AMB midpoint and parallel-buy premium: not computed
+
+🇬🇭 GH₵12.7775 (3 Dec)
+🇰🇪 KSh140.7300 (4 Dec)
+🇿🇦 R18.9320 (4 Dec)
+🇪🇬 E£58.4003 (6 Dec)
+
+📊 MARKET INSIGHT
+
+Nigeria: parallel-market premiums are not published in this edition because verified current independent observations were unavailable. CBN benchmarks shown are the latest available (4 Dec).
+
+Cross-market change since the previous Flagship:
+
+• Egypt: moves were mixed; the largest was GBP (+0.06%).
+
+Official reference dates: Ghana 3 Dec; Kenya 4 Dec; South Africa 4 Dec; Egypt 6 Dec.
+Kenya: 4 Dec figures carried forward with their true effective date.
+South Africa: 4 Dec figures carried forward with their true effective date.
+Egypt: 6 Dec figures carried forward with their true effective date.
+
+SOURCES & METHODOLOGY
+
+Official rates: Latest available central-bank reference rates, with effective dates indicated.
+
+Nigeria parallel-market rates: Aggregated from multiple independent market sources.
+
+AMB midpoint: Average of the parallel buy-range and sell-range midpoints.
+
+Parallel-buy premium (%) = (parallel buying midpoint ÷ CBN selling rate − 1) × 100.
+
+Nigeria’s USD benchmark is the CBN NFEM rate; GBP and EUR use the CBN’s published selling rows for the same effective date.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets
