@@ -1,0 +1,39 @@
+🌍 AFRICA MONEY BRIEF | FX EARLY LOOK
+📅 Tuesday, 8 December 2026 · pre-market
+
+Previous-close and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
+
+🇳🇬 NIGERIA
+• USD: ₦1,387.64 (7 Dec; CBN NFEM) +0.15% vs 4 Dec
+• GBP: ₦1,802.54 (7 Dec; CBN published selling) +0.44% vs 4 Dec
+• EUR: ₦1,507.67 (7 Dec; CBN published selling) +0.72% vs 4 Dec
+
+Parallel-market ranges are withheld this morning: fewer than two independent current observations could be verified, so no premium is shown.
+
+🇬🇭 GHANA (7 Dec)
+US$1 = GH₵11.9400 | £1 = GH₵15.5155 | €1 = GH₵12.9777
+Bank of Ghana interbank mid-rates; the cedi was softer by 1.10% against the US dollar versus the 3 Dec reference.
+
+🇰🇪 KENYA (7 Dec)
+US$1 = KSh130.1400 | £1 = KSh169.1000 | €1 = KSh141.0600
+CBK commercial-banks’ average closing rates (not a standalone buy or sell quote).
+
+🇿🇦 SOUTH AFRICA (7 Dec)
+US$1 = R17.3480 | £1 = R22.5758 | €1 = R18.8226
+SARB HomePageRates weighted-average bank rates dated 7 Dec; carried forward from the validated 7 Dec Flagship because the SARB host was unreachable from the preparer network at 06:20 WAT 8 Dec.
+
+🇪🇬 EGYPT (6 Dec)
+US$1 = E£53.9370 | £1 = E£70.0479 | €1 = E£58.4003
+Midpoints of CBE official buy/sell rates dated 6 Dec: USD 53.8690/54.0049, GBP 69.9543/70.1415, EUR 58.3186/58.4819; latest verified value carried forward with its true date because the CBE page rejected the 8 Dec check.
+
+SOURCES & METHODOLOGY
+
+Official rates: latest available central-bank reference rates (CBN, Bank of Ghana, CBK, SARB, CBE), with effective dates indicated. Ghana and Egypt figures are midpoints of published buy/sell rates.
+
+Nigeria parallel-market rates: not published in this edition. When available: Aggregated from multiple independent market sources.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice. The Flagship edition follows after verification.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets
