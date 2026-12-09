@@ -20,7 +20,7 @@ CBK commercial-banks’ average closing rates (not a standalone buy or sell quot
 
 🇿🇦 SOUTH AFRICA (8 Dec)
 US$1 = R17.4049 | £1 = R22.6098 | €1 = R18.9061
-SARB HomePageRates weighted-average bank rates dated 8 Dec, carried forward from the latest verified value; the SARB endpoint was blocked at 06:30 WAT 9 Dec.
+SARB HomePageRates weighted-average bank rates dated 8 Dec, carried forward from the latest verified value; the SARB endpoint was blocked at 06:17 WAT 9 Dec.
 
 🇪🇬 EGYPT (7 Dec)
 US$1 = E£54.0552 | £1 = E£70.2744 | €1 = E£58.7580
