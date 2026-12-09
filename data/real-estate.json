@@ -1,7 +1,7 @@
 {
  "schema": "amb-real-estate/1",
- "as_of": "2026-12-02",
- "release": "Kenya review (2 Dec): HassConsult's Q3 2026 index (5-6 Nov) shows Nairobi suburban asking prices +2.3% and rents +2.7% in the quarter, satellite-town asking prices -0.6% to an average of KSh14.43m (second straight fall) with rents +0.4%; the coverage read gives no Q3 yield, so the Q2 yields stay as published and are labelled Q2. A Cytonn Nairobi residential report with node-level yields (Kilimani 6.3%, Kileleshwa 6.6%, Westlands 6.3%) was read but held: undated, about 170 days old, read only via a model-extracted summary, and its detached-house average (5.3%) differs from HassConsult's 7.4% by more than the 25% gate. Nairobi stays 'collecting'",
+ "as_of": "2026-12-09",
+ "release": "South Africa review (9 Dec): no new qualifying yield records. New context: PayProp's Q2 2026 rental index (reported 18 Sep 2026) puts the average Cape Town rent at R12,561 a month, +9.7% on a year earlier (about US$722 at AMB's SARB-based rate of R17.4049 on 8 Dec); no yield published. A Johannesburg agent article citing 'around 16%' gross for parts of Sandton was held: above the 15% gate, data source and period not stated. Johannesburg and Cape Town residential yields remain the Q2 2026 asking-price series from one publisher; prime offices single-source. Both stay 'collecting'",
  "grades": {
   "A": "Official or transaction-based index",
   "B": "Published research report",
@@ -310,7 +310,11 @@
      "collected": "2026-10-10"
     }
    ],
-   "cross_note": "City average 9.49% (GPG) is consistent with Western Cape sectional-title yields below 10% (PayProp/TPN, 2025). No prime-office yield published for Cape Town in the Knight Frank H1 2026 dashboard (vacancy only)."
+   "cross_note": "City average 9.49% (GPG) is consistent with Western Cape sectional-title yields below 10% (PayProp/TPN, 2025). No prime-office yield published for Cape Town in the Knight Frank H1 2026 dashboard (vacancy only). Rent context: PayProp Q2 2026 average Cape Town rent R12,561 a month (+9.7% year on year; reported 18 Sep 2026); rent only, so not a yield cross-check.",
+   "sources": [
+    "Global Property Guide Q2 2026 asking-price yields (city tables)",
+    "PayProp Rental Index Q2 2026 (average rent only), as reported by EWN, 18 Sep 2026"
+   ]
   },
   "cairo": {
    "name": "Cairo",
@@ -509,6 +513,14 @@
   {
    "item": "Cytonn Nairobi Metropolitan Area Residential Report 2026 (Cytonn Weekly #23.2026; node-level apartment yields, e.g. Kilimani 6.3%, Kileleshwa 6.6%, Westlands 6.3%, Rongai 9.8%)",
    "reason": "No publication date stated (market data to 12 Jun 2026, about 170 days old, past the 120-day stale limit); no sample size or yield definition; the file could not be downloaded here, so figures come from a model-extracted summary with an ambiguous table layout; detached average 5.3% vs HassConsult suburban houses 7.4% is a gap above 25%. Held, not entered."
+  },
+  {
+   "item": "Sandton gross yield 'around 16%' (agent article, 3 Sep 2026)",
+   "reason": "Above the 15% gross-yield gate; data source and period not stated; marketing-style quote with no sample."
+  },
+  {
+   "item": "Cape Town Atlantic Seaboard modelled short-let returns (press release, 1 Jun 2026)",
+   "reason": "Unsourced model with no sample or period; short-let figures are not accepted until AirDNA access exists."
   }
  ]
 }
