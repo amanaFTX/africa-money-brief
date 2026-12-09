@@ -1,0 +1,74 @@
+{
+ "schema": "amb-fx-early/1",
+ "edition_id": "AMB-FX-EARLY-2026-12-09-v1",
+ "date": "2026-12-09",
+ "edition_type": "Early Look",
+ "status": "PREPARED — NOT PUBLISHED",
+ "headline": "Early reference: latest official benchmarks with effective dates. Nigeria parallel ranges are withheld this morning because no current independent observations could be verified. Indicative; not executable quotes.",
+ "nigeria": {
+  "USD": {
+   "official_selling_rate": 1389.9583,
+   "official_rate_date": "2026-12-08",
+   "official_basis": "CBN selling rate (NFEM)"
+  },
+  "GBP": {
+   "official_selling_rate": 1805.9728,
+   "official_rate_date": "2026-12-08",
+   "official_basis": "CBN published selling rate"
+  },
+  "EUR": {
+   "official_selling_rate": 1507.8268,
+   "official_rate_date": "2026-12-08",
+   "official_basis": "CBN published selling rate"
+  }
+ },
+ "nigeria_note": "CBN selling rates dated 8 Dec (Tuesday) are the latest available benchmarks at 06:30 WAT 9 Dec. Nigeria parallel-market ranges are withheld: fewer than two independent current observations could be verified (BLOCKED_SOURCE), so no premium is shown. Premium = parallel buying midpoint ÷ CBN selling rate − 1.",
+ "markets": {
+  "Ghana": {
+   "symbol": "GH₵",
+   "asof": "2026-12-08",
+   "rates": {
+    "USD": 11.95,
+    "GBP": 15.5476,
+    "EUR": 12.9948
+   },
+   "note": "Bank of Ghana Daily Interbank FX mid-rates dated 8 Dec (buy/sell USD 11.9440/11.9560, GBP 15.5392/15.5559, EUR 12.9883/13.0012); latest dated table on the official page at 06:30 WAT 9 Dec."
+  },
+  "Kenya": {
+   "symbol": "KSh",
+   "asof": "2026-12-07",
+   "rates": {
+    "USD": 130.14,
+    "GBP": 169.03,
+    "EUR": 141.39
+   },
+   "note": "CBK Daily KES commercial-banks' average closing rates as shown on the official CBK page dated 8 Dec; the page does not state the underlying closing date, so the 7 Dec prior-session close is inferred. Not a standalone buy or sell quote."
+  },
+  "South Africa": {
+   "symbol": "R",
+   "asof": "2026-12-08",
+   "rates": {
+    "USD": 17.4049,
+    "GBP": 22.6098,
+    "EUR": 18.9061
+   },
+   "note": "SARB HomePageRates weighted-average bank rates dated 8 Dec, carried forward from the latest verified value; the SARB endpoint was blocked at 06:30 WAT 9 Dec."
+  },
+  "Egypt": {
+   "symbol": "E£",
+   "asof": "2026-12-07",
+   "rates": {
+    "USD": 54.0552,
+    "GBP": 70.2744,
+    "EUR": 58.758
+   },
+   "note": "Midpoints of CBE official buy/sell rates dated 7 Dec: USD 53.9854/54.1249, GBP 70.1757/70.3731, EUR 58.6768/58.8391; latest verified value carried forward with its true date because the CBE page rejected access."
+  }
+ },
+ "markets_note": "Latest official reference values with effective dates: Ghana BoG interbank mid-rates (8 Dec); Kenya CBK commercial-banks' average closing rates (7 Dec close inferred; not a standalone buy or sell quote); South Africa SARB weighted-average bank rates (8 Dec, carried forward); Egypt midpoints of CBE official buy/sell rates (7 Dec, carried forward).",
+ "verified_at_wat": "2026-12-09T06:25:00+01:00",
+ "nigeria_market_note_short": "Parallel ranges withheld · no current observations verified · 06:25 WAT",
+ "method": "premium_pct = (parallel buying midpoint / CBN selling rate - 1) x 100",
+ "parallel_source": "Aggregated from multiple independent market sources.",
+ "official_sources": "Central Bank of Nigeria and national official reference tables"
+}
