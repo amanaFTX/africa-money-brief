@@ -542,6 +542,12 @@
    "type": "Early Look",
    "url": "fx.html#early-look-2026-12-10",
    "json": "data/fx/early-2026-12-10.json"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "FX Flagship",
+   "url": "fx.html#flagship-2026-12-10",
+   "json": "data/fx/2026-12-10.json"
   }
  ]
 }
