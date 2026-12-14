@@ -1,6 +1,6 @@
 {
   "schema": "amb-money-rates/1",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-11",
   "countries": {
     "NG": {
       "name": "Nigeria",
@@ -20,30 +20,30 @@
       },
       "bills": {
         "basis": "discount",
-        "auction": "2026-12-02",
-        "src": "CBN/DMO primary auction, 2 Dec (stop rates as reported by press; official release not retrieved)",
+        "auction": "2026-12-09",
+        "src": "CBN/DMO primary auction, 9 Dec (stop rates as reported by press and research notes; official release not retrieved)",
         "src_url": "https://www.dmo.gov.ng/",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 16.29,
-            "prev": 16.0,
-            "alloc": "₦41.58bn allotted of ₦100bn offered"
+            "rate": 16.34,
+            "prev": 16.29,
+            "alloc": "₦59.18bn allotted of ₦100bn offered"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 16.35,
-            "prev": 16.14,
-            "alloc": "₦30.90bn allotted of ₦100bn offered"
+            "rate": 16.59,
+            "prev": 16.35,
+            "alloc": "₦21.97bn allotted of ₦100bn offered"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 16.99,
-            "prev": 16.6,
-            "alloc": "About ₦1.32tn allotted of ₦650bn offered; about ₦1.48tn subscribed"
+            "rate": 17.75,
+            "prev": 16.99,
+            "alloc": "About ₦1.77tn allotted of ₦600bn offered; about ₦2.07tn subscribed"
           }
         ]
       },
@@ -125,7 +125,7 @@
             "terms": "From UBA’s November 2026 service charges and rates guide"
           }
         ],
-        "note": "These pages state no effective date; the date shown is when AMB last checked them (they were not re-checked on 4 Dec). Fixed deposits: Stanbic IBTC and others quote on request. Interest is subject to 10% withholding tax."
+        "note": "These pages state no effective date. The date shown is the last time AMB checked all four (27 Nov). Access and Fidelity showed the same rates on 11 Dec; GTBank and UBA could not be re-confirmed on 11 Dec. Fixed deposits: Stanbic IBTC and others quote on request. Interest is subject to 10% withholding tax."
       }
     },
     "GH": {
@@ -146,30 +146,30 @@
       },
       "bills": {
         "basis": "interest",
-        "auction": "2026-11-27",
-        "src": "Bank of Ghana tender notice BG/FMD/2026/58, tender 2035 of 27 Nov (issue date 30 Nov); the 4 Dec tender notice could not be opened at AMB's check",
-        "src_url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Auctresults-2035.pdf",
+        "auction": "2026-12-03",
+        "src": "Bank of Ghana tender 2036 of 3 Dec (issue date 7 Dec)",
+        "src_url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/Auctresults-2036.pdf",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 4.5405,
-            "prev": 4.5193,
-            "alloc": "Interest rate (discount rate 4.4896%)"
+            "rate": 4.7292,
+            "prev": 4.5405,
+            "alloc": "Interest rate (discount rate 4.6740%)"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 6.1065,
-            "prev": 6.121,
-            "alloc": "Interest rate (discount rate 5.9256%)"
+            "rate": 6.1004,
+            "prev": 6.1065,
+            "alloc": "Interest rate (discount rate 5.9198%)"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 9.3994,
-            "prev": 9.4471,
-            "alloc": "Interest rate (discount rate 8.5918%)"
+            "rate": 9.4198,
+            "prev": 9.3994,
+            "alloc": "Interest rate (discount rate 8.6089%)"
           }
         ]
       },
@@ -200,7 +200,7 @@
             "terms": "System average"
           }
         ],
-        "note": "The October 6-month deposit average (10.28%) is above the latest 182-day bill (6.11%)."
+        "note": "The October 6-month deposit average (10.28%) is above the latest 182-day bill (6.10%)."
       }
     },
     "KE": {
@@ -210,41 +210,41 @@
       "policy": {
         "label": "Central Bank Rate",
         "rate": 8.75,
-        "date": "2026-10-07",
-        "note": "Held again at the 7 Oct MPC meeting.",
-        "src": "CBK MPC press release, 7 Oct 2026"
+        "date": "2026-12-09",
+        "note": "Held at the 9 Dec MPC meeting (as reported).",
+        "src": "CBK MPC decision, 9 Dec 2026 (as reported)"
       },
       "inflation": {
-        "rate": 7.6,
+        "rate": 7.63,
         "period": "Nov 2026",
-        "src": "KNBS November 2026, as reported"
+        "src": "KNBS November 2026, as shown on the CBK website"
       },
       "bills": {
         "basis": "interest",
-        "auction": "2026-11-26",
-        "src": "CBK treasury bills page, checked 27 Nov: 26 Nov auction average rates (value date 30 Nov). The 3 Dec auction result was not retrieved on 4 Dec",
-        "src_url": "https://www.centralbank.go.ke/bills-bonds/treasury-bills/",
+        "auction": "2026-12-10",
+        "src": "CBK Treasury bills on offer page: previous average interest rates ahead of the 17 Dec auction, taken as the 10 Dec results",
+        "src_url": "https://centralbank.go.ke/treasury-bills-on-offer/",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 8.7472,
-            "prev": 8.7422,
-            "alloc": "Weighted average, accepted bids"
+            "rate": 8.749,
+            "prev": 8.749,
+            "alloc": "Average interest rate"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 8.819,
-            "prev": 8.8286,
-            "alloc": "Weighted average, accepted bids"
+            "rate": 8.8082,
+            "prev": 8.809,
+            "alloc": "Average interest rate"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 8.9858,
-            "prev": 8.9943,
-            "alloc": "Weighted average, accepted bids"
+            "rate": 8.9871,
+            "prev": 8.984,
+            "alloc": "Average interest rate"
           }
         ]
       },
@@ -330,9 +330,9 @@
         "src": "CBE decision (as reported)"
       },
       "inflation": {
-        "rate": 12.7,
-        "period": "Oct 2026 (urban)",
-        "src": "CAPMAS October 2026 urban headline (as reported)"
+        "rate": 14.3,
+        "period": "Nov 2026 (urban)",
+        "src": "CAPMAS November 2026 urban headline (as reported)"
       },
       "bills": null,
       "deposits": null

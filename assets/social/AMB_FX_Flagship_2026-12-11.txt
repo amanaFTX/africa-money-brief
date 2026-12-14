@@ -1,0 +1,74 @@
+🌍 AFRICA MONEY BRIEF | FX FLAGSHIP
+📅 Friday, 11 December 2026
+
+Africa’s latest official and parallel-market currency references across Nigeria, Ghana, Kenya, South Africa and Egypt. Each rate carries its effective date.
+
+USD — Local currency per US$1
+
+🇳🇬 Official: ₦1,395.29 (10 Dec; CBN NFEM)
+🇳🇬 Parallel: Buy ₦1,490–1,501 | Sell ₦1,510–1,511
+📊 AMB midpoint: ₦1,503.00 | Parallel-buy premium: +7.18%
+
+🇬🇭 GH₵11.9600 (10 Dec)
+🇰🇪 KSh130.1900 (11 Dec)
+🇿🇦 R17.5534 (11 Dec)
+🇪🇬 E£54.2496 (10 Dec)
+
+GBP — Local currency per £1
+
+🇳🇬 Official: ₦1,815.55 (10 Dec; CBN published selling)
+🇳🇬 Parallel: Buy ₦1,881–1,948 | Sell ₦1,900–1,967
+📊 AMB midpoint: ₦1,924.00 | Parallel-buy premium: +5.45%
+
+🇬🇭 GH₵15.4960 (10 Dec)
+🇰🇪 KSh168.0700 (11 Dec)
+🇿🇦 R22.7466 (11 Dec)
+🇪🇬 E£70.6900 (10 Dec)
+
+EUR — Local currency per €1
+
+🇳🇬 Official: ₦1,513.88 (10 Dec; CBN published selling)
+🇳🇬 Parallel: Buy ₦1,581–1,624 | Sell ₦1,601–1,641
+📊 AMB midpoint: ₦1,611.75 | Parallel-buy premium: +5.85%
+
+🇬🇭 GH₵12.9155 (10 Dec)
+🇰🇪 KSh140.2800 (11 Dec)
+🇿🇦 R19.0050 (11 Dec)
+🇪🇬 E£58.9776 (10 Dec)
+
+📊 MARKET INSIGHT
+
+Nigeria’s indicative parallel-buy premiums against the latest CBN selling benchmarks:
+
+• USD: +7.18%
+• EUR: +5.85%
+• GBP: +5.45%
+
+USD carries the widest premium. GBP carries the narrowest.
+
+Cross-market change since the previous Flagship:
+
+• Ghana: the cedi weakened across USD, GBP and EUR versus the 9 Dec reference; the largest move was against USD (0.93%).
+• Kenya: moves were mixed; the largest was GBP (-1.08%).
+• South Africa: the rand weakened across USD, GBP and EUR versus the 10 Dec reference; the largest move was against USD (0.53%).
+• Egypt: the pound weakened across USD, GBP and EUR versus the 9 Dec reference; the largest move was against GBP (0.32%).
+
+Official reference dates: Ghana 10 Dec; Kenya 11 Dec; South Africa 11 Dec; Egypt 10 Dec.
+
+SOURCES & METHODOLOGY
+
+Official rates: Latest available central-bank reference rates, with effective dates indicated.
+
+Nigeria parallel-market rates: Aggregated from multiple independent market sources.
+
+AMB midpoint: Average of the parallel buy-range and sell-range midpoints.
+
+Parallel-buy premium (%) = (parallel buying midpoint ÷ CBN selling rate − 1) × 100.
+
+Nigeria’s USD benchmark is the CBN NFEM rate; GBP and EUR use the CBN’s published selling rows for the same effective date.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets

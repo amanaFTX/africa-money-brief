@@ -1,102 +1,102 @@
 {
  "schema": "amb-fx-site/1",
- "edition_id": "AMB-FX-2026-12-10",
- "date": "2026-12-10",
+ "edition_id": "AMB-FX-2026-12-11",
+ "date": "2026-12-11",
  "edition_type": "FX Flagship",
  "status": "VALIDATED — READY TO PUBLISH",
  "nigeria": {
   "USD": {
-   "official_selling_rate": 1393.6736,
-   "official_rate_date": "2026-12-09",
+   "official_selling_rate": 1395.2853,
+   "official_rate_date": "2026-12-10",
    "official_basis": "CBN selling rate (NFEM)",
-   "parallel_buy_low": 1489.0,
-   "parallel_buy_high": 1506.0,
-   "parallel_sell_low": 1504.0,
-   "parallel_sell_high": 1515.0,
-   "premium_pct": 7.45,
-   "parallel_observation_count": 4,
-   "parallel_observation_label": "Four independent current-day observations updated 04:45, 07:00, 10:06 and 10:09 WAT on 10 Dec; verified 13:33 WAT",
+   "parallel_buy_low": 1490.0,
+   "parallel_buy_high": 1501.0,
+   "parallel_sell_low": 1510.0,
+   "parallel_sell_high": 1511.0,
+   "premium_pct": 7.18,
+   "parallel_observation_count": 3,
+   "parallel_observation_label": "Three independent current-day observations updated 00:42, 01:00 and 02:52 WAT on 11 Dec; verified 13:35 WAT",
    "value_label": "Current-day observations; indicative, not executable quotes",
    "range_flag_acknowledged": false,
-   "range_flag_reason": "Within the width threshold; four independent current-day observations retained as extrema."
+   "range_flag_reason": "Within the width threshold; three independent current-day observations retained as extrema."
   },
   "GBP": {
-   "official_selling_rate": 1819.1622,
-   "official_rate_date": "2026-12-09",
+   "official_selling_rate": 1815.5452,
+   "official_rate_date": "2026-12-10",
    "official_basis": "CBN published selling rate",
-   "parallel_buy_low": 1865.0,
-   "parallel_buy_high": 1939.0,
-   "parallel_sell_low": 1885.0,
-   "parallel_sell_high": 1958.0,
-   "premium_pct": 4.55,
-   "parallel_observation_count": 4,
-   "parallel_observation_label": "Four independent current-day observations updated 04:45, 07:00, 10:06 and 10:09 WAT on 10 Dec; verified 13:33 WAT",
+   "parallel_buy_low": 1881.0,
+   "parallel_buy_high": 1948.0,
+   "parallel_sell_low": 1900.0,
+   "parallel_sell_high": 1967.0,
+   "premium_pct": 5.45,
+   "parallel_observation_count": 2,
+   "parallel_observation_label": "Two independent current-day observations updated 00:42 and 01:00 WAT on 11 Dec; verified 13:35 WAT",
    "value_label": "Current-day observations; indicative, not executable quotes",
    "range_flag_acknowledged": true,
-   "range_flag_reason": "The 3.89% buy and 3.80% sell spans exceed the 1.5% review gate because four current retail sources diverge across physical-cash, BDC and blended street/P2P methodologies; all four independent current-day observations are retained as extrema."
+   "range_flag_reason": "The 3.56% buy and 3.53% sell spans exceed the 1.5% review gate because two current retail sources diverge across physical-cash, BDC and blended street/P2P methodologies; both independent current-day observations are retained as extrema."
   },
   "EUR": {
-   "official_selling_rate": 1516.1775,
-   "official_rate_date": "2026-12-09",
+   "official_selling_rate": 1513.8846,
+   "official_rate_date": "2026-12-10",
    "official_basis": "CBN published selling rate",
-   "parallel_buy_low": 1560.0,
-   "parallel_buy_high": 1617.0,
-   "parallel_sell_low": 1580.0,
-   "parallel_sell_high": 1633.0,
-   "premium_pct": 4.77,
-   "parallel_observation_count": 4,
-   "parallel_observation_label": "Four independent current-day observations updated 04:45, 07:00, 10:06 and 10:09 WAT on 10 Dec; verified 13:33 WAT",
+   "parallel_buy_low": 1581.0,
+   "parallel_buy_high": 1624.0,
+   "parallel_sell_low": 1601.0,
+   "parallel_sell_high": 1641.0,
+   "premium_pct": 5.85,
+   "parallel_observation_count": 2,
+   "parallel_observation_label": "Two independent current-day observations updated 00:42 and 01:00 WAT on 11 Dec; verified 13:35 WAT",
    "value_label": "Current-day observations; indicative, not executable quotes",
    "range_flag_acknowledged": true,
-   "range_flag_reason": "The 3.59% buy and 3.30% sell spans exceed the 1.5% review gate because four current retail sources diverge across physical-cash, BDC and blended street/P2P methodologies; all four independent current-day observations are retained as extrema."
+   "range_flag_reason": "The 2.72% buy and 2.50% sell spans exceed the 1.5% review gate because two current retail sources diverge across physical-cash, BDC and blended street/P2P methodologies; both independent current-day observations are retained as extrema."
   }
  },
- "nigeria_note": "CBN selling rates dated 9 Dec are the latest available benchmarks at 13:33 WAT 10 Dec. Nigeria parallel ranges combine four independent current-day observations updated 04:45, 07:00, 10:06 and 10:09 WAT on 10 Dec; extrema preserve cross-source dispersion. Aggregated from multiple independent market sources. Indicative, not executable quotes. Premium = parallel buying midpoint ÷ CBN selling rate − 1.",
+ "nigeria_note": "CBN selling rates dated 10 Dec are the latest available benchmarks at 13:35 WAT 11 Dec. Nigeria parallel ranges combine three independent current-day USD observations updated 00:42, 01:00 and 02:52 WAT, and two independent GBP/EUR observations updated 00:42 and 01:00 WAT on 11 Dec; extrema preserve cross-source dispersion. Aggregated from multiple independent market sources. Indicative, not executable quotes. Premium = parallel buying midpoint ÷ CBN selling rate − 1.",
  "markets": {
   "Ghana": {
    "symbol": "GH₵",
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "rates": {
-    "USD": 11.85,
-    "GBP": 15.4655,
-    "EUR": 12.8997
+    "USD": 11.96,
+    "GBP": 15.496,
+    "EUR": 12.9155
    },
-   "note": "Bank of Ghana Daily Interbank FX mid-rates dated 9 Dec (buy/sell USD 11.8441/11.8559, GBP 15.4577/15.4732, EUR 12.8943/12.9051); independently verified on the official page at 13:33 WAT 10 Dec."
+   "note": "Bank of Ghana Daily Interbank FX mid-rates dated 10 Dec (buy/sell USD 11.9540/11.9660, GBP 15.4876/15.5043, EUR 12.9096/12.9213); independently verified on the official page at 13:35 WAT 11 Dec."
   },
   "Kenya": {
    "symbol": "KSh",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "rates": {
-    "USD": 130.13,
-    "GBP": 169.9,
-    "EUR": 141.69
+    "USD": 130.19,
+    "GBP": 168.07,
+    "EUR": 140.28
    },
-   "note": "CBK Daily KES commercial-banks' average closing rates dated 10 Dec, independently verified from the official CBK page at 13:33 WAT. Not a standalone buy or sell quote."
+   "note": "CBK Daily KES commercial-banks' average closing rates dated 11 Dec, independently verified against the official CBK daily table at 13:35 WAT. Not a standalone buy or sell quote."
   },
   "South Africa": {
    "symbol": "R",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "rates": {
-    "USD": 17.4609,
-    "GBP": 22.7272,
-    "EUR": 18.9512
+    "USD": 17.5534,
+    "GBP": 22.7466,
+    "EUR": 19.005
    },
-   "note": "SARB HomePageRates weighted-average bank rates dated 10 Dec; independently retrieved from the official endpoint at 13:33 WAT."
+   "note": "SARB HomePageRates weighted-average bank rates dated 11 Dec; independently retrieved from the official endpoint at 13:35 WAT."
   },
   "Egypt": {
    "symbol": "E£",
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "rates": {
-    "USD": 54.1211,
-    "GBP": 70.4631,
-    "EUR": 58.7891
+    "USD": 54.2496,
+    "GBP": 70.69,
+    "EUR": 58.9776
    },
-   "note": "Midpoints of CBE official average-market buy/sell rates dated 9 Dec: USD 54.0711/54.1711, GBP 70.3033/70.6229, EUR 58.6780/58.9002; independently verified in the official CBE table at 13:33 WAT 10 Dec."
+   "note": "Midpoints of CBE official average-market buy/sell rates dated 10 Dec: USD 54.1996/54.2996, GBP 70.5028/70.8772, EUR 58.7849/59.1703; latest verified CBE values at 13:35 WAT 11 Dec."
   }
  },
- "markets_note": "Latest official reference values with effective dates: Ghana BoG interbank mid-rates (9 Dec); Kenya CBK commercial-banks' average closing rates (10 Dec; not a standalone buy or sell quote); South Africa SARB weighted-average bank rates (10 Dec); Egypt CBE official average-market buy/sell midpoints (9 Dec).",
- "verified_at_wat": "2026-12-10T13:33:00+01:00",
- "nigeria_market_note_short": "4 independent current-day observations · verified 13:33 WAT · indicative",
+ "markets_note": "Latest official reference values with effective dates: Ghana BoG interbank mid-rates (10 Dec); Kenya CBK commercial-banks' average closing rates (11 Dec; not a standalone buy or sell quote); South Africa SARB weighted-average bank rates (11 Dec); Egypt CBE official average-market buy/sell midpoints (10 Dec).",
+ "verified_at_wat": "2026-12-11T13:35:00+01:00",
+ "nigeria_market_note_short": "2–3 independent current-day observations · verified 13:35 WAT · indicative",
  "method": "premium_pct = (parallel buying midpoint / CBN selling rate - 1) x 100",
  "parallel_source": "Aggregated from multiple independent market sources.",
  "official_sources": "Central Bank of Nigeria and national official reference tables"
