@@ -1007,3 +1007,18 @@ date,pair,market,rate_type,low,high,mid,official,premium_pct,asof
 2026-12-15,USD/EGY,Egypt,official,,,54.0031,54.0031,,2026-12-13
 2026-12-15,GBP/EGY,Egypt,official,,,69.8532,69.8532,,2026-12-13
 2026-12-15,EUR/EGY,Egypt,official,,,58.3506,58.3506,,2026-12-13
+2026-12-16,USD/NGN,Nigeria,official_cbn_selling,,,1398.6756,1398.6756,,2026-12-15
+2026-12-16,GBP/NGN,Nigeria,official_cbn_selling,,,1793.9413,1793.9413,,2026-12-15
+2026-12-16,EUR/NGN,Nigeria,official_cbn_selling,,,1501.1985,1501.1985,,2026-12-15
+2026-12-16,USD/GHA,Ghana,official,,,11.9,11.9,,2026-12-15
+2026-12-16,GBP/GHA,Ghana,official,,,15.2826,15.2826,,2026-12-15
+2026-12-16,EUR/GHA,Ghana,official,,,12.792,12.792,,2026-12-15
+2026-12-16,USD/KEN,Kenya,official,,,130.34,130.34,,2026-12-16
+2026-12-16,GBP/KEN,Kenya,official,,,167.24,167.24,,2026-12-16
+2026-12-16,EUR/KEN,Kenya,official,,,140.14,140.14,,2026-12-16
+2026-12-16,USD/SOU,South Africa,official,,,17.5563,17.5563,,2026-12-15
+2026-12-16,GBP/SOU,South Africa,official,,,22.5493,22.5493,,2026-12-15
+2026-12-16,EUR/SOU,South Africa,official,,,18.8564,18.8564,,2026-12-15
+2026-12-16,USD/EGY,Egypt,official,,,54.2417,54.2417,,2026-12-15
+2026-12-16,GBP/EGY,Egypt,official,,,69.622,69.622,,2026-12-15
+2026-12-16,EUR/EGY,Egypt,official,,,58.2231,58.2231,,2026-12-15
