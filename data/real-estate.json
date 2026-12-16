@@ -1,7 +1,7 @@
 {
  "schema": "amb-real-estate/1",
- "as_of": "2026-12-09",
- "release": "South Africa review (9 Dec): no new qualifying yield records. New context: PayProp's Q2 2026 rental index (reported 18 Sep 2026) puts the average Cape Town rent at R12,561 a month, +9.7% on a year earlier (about US$722 at AMB's SARB-based rate of R17.4049 on 8 Dec); no yield published. A Johannesburg agent article citing 'around 16%' gross for parts of Sandton was held: above the 15% gate, data source and period not stated. Johannesburg and Cape Town residential yields remain the Q2 2026 asking-price series from one publisher; prime offices single-source. Both stay 'collecting'",
+ "as_of": "2026-12-16",
+ "release": "Ghana review (16 Dec): no new qualifying yield records. New context: Knight Frank's Africa Report 2026/27 puts prime residential yields in Accra at 8-11% (average about 9%) and Grade A office rents at US$25-30 per m2 a month; it gives no yield definition, sample or publication date, so it is not entered in the tables. Rent payments accounted for 13.8% of Ghana's 5.4% inflation in November (Ghana Statistical Service, as reported 2 Dec), about 0.7 percentage points. For comparison, Ghana's 364-day Treasury bill paid 9.42% at the 3 Dec tender (Bank of Ghana, interest-rate basis). Accra stays 'collecting'",
  "grades": {
   "A": "Official or transaction-based index",
   "B": "Published research report",
@@ -521,6 +521,18 @@
   {
    "item": "Cape Town Atlantic Seaboard modelled short-let returns (press release, 1 Jun 2026)",
    "reason": "Unsourced model with no sample or period; short-let figures are not accepted until AirDNA access exists."
+  },
+  {
+   "item": "Accra prime residential yield of 8-11%, average about 9% (Knight Frank Africa Report 2026/27, Ghana section; office 9.5% on a chart labelled Ghana)",
+   "reason": "Context only, not entered. Residential text refers to prime property in Accra but gives a range with no yield definition, sample or publication date; office yield is a Ghana-labelled chart value, not Accra-specific. No independent second source of comparable basis. Same treatment as the report's Nigeria figures."
+  },
+  {
+   "item": "Q4 2026 Ghanaian listing-portal market report (asking prices; updated 14 Dec 2026)",
+   "reason": "Held, not entered. Publishes Accra listing counts by district and some same-area, same-size asking-price yields, but reuse is licensed only with named credit and a link, which conflicts with AMB's no-provider-names rule; robots.txt and terms not independently checked. Owner decision needed (same question as the Nigerian Q3 2026 portal report)."
+  },
+  {
+   "item": "Q3 2026 Ghanaian listing-company rent index (published 2 Oct 2026)",
+   "reason": "Rents only, no yields or per-zone listing counts; company's own listings; the publisher says quarterly changes are pending reconciliation against closed-quarter data. Fails the 20-listing gate."
   }
  ]
 }
