@@ -6,8 +6,8 @@ Africa’s latest official and parallel-market currency references across Nigeri
 USD — Local currency per US$1
 
 🇳🇬 Official: ₦1,398.68 (15 Dec; CBN NFEM)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,504–1,517 | Sell ₦1,518–1,530
+📊 AMB midpoint: ₦1,517.25 | Parallel-buy premium: +8.00%
 
 🇬🇭 GH₵11.9000 (15 Dec)
 🇰🇪 KSh130.3400 (16 Dec)
@@ -17,8 +17,8 @@ USD — Local currency per US$1
 GBP — Local currency per £1
 
 🇳🇬 Official: ₦1,793.94 (15 Dec; CBN published selling)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,890–1,927 | Sell ₦1,930–1,946
+📊 AMB midpoint: ₦1,923.25 | Parallel-buy premium: +6.39%
 
 🇬🇭 GH₵15.2826 (15 Dec)
 🇰🇪 KSh167.2400 (16 Dec)
@@ -28,17 +28,27 @@ GBP — Local currency per £1
 EUR — Local currency per €1
 
 🇳🇬 Official: ₦1,501.20 (15 Dec; CBN published selling)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,570–1,614 | Sell ₦1,620–1,630
+📊 AMB midpoint: ₦1,608.50 | Parallel-buy premium: +6.05%
 
 🇬🇭 GH₵12.7920 (15 Dec)
 🇰🇪 KSh140.1400 (16 Dec)
 🇿🇦 R18.8564 (15 Dec)
 🇪🇬 E£58.2231 (15 Dec)
 
+NIGERIA MARKET NOTE
+
+Five independent current-day observations per currency were retained as ranges. GBP buy and EUR buy cross the 1.5% dispersion review gate; the documented spans reflect genuine differences among current retail-market methodologies rather than a single executable quote.
+
 📊 MARKET INSIGHT
 
-Nigeria: parallel-market premiums are not published in this edition because verified current independent observations were unavailable. CBN benchmarks shown are the latest available (15 Dec).
+Nigeria’s indicative parallel-buy premiums against the latest CBN selling benchmarks:
+
+• USD: +8.00%
+• GBP: +6.39%
+• EUR: +6.05%
+
+USD carries the widest premium. EUR carries the narrowest.
 
 Cross-market change since the previous Flagship:
 
