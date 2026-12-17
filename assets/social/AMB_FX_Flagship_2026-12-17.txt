@@ -38,7 +38,7 @@ EUR — Local currency per €1
 
 NIGERIA MARKET NOTE
 
-Four independent current-day observations per currency were retained as ranges. GBP buy and EUR buy cross the 1.5% dispersion review gate; the documented spans reflect genuine differences among current retail-market methodologies rather than a single executable quote.
+Four independent current-day observations per currency were retained as ranges. GBP buy and EUR buy cross the 1.5% dispersion review gate; the documented spans reflect genuine differences among current retail-market methodologies rather than a single executable quote. Aggregated from multiple independent market sources.
 
 📊 MARKET INSIGHT
 

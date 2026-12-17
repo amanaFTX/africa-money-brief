@@ -53,7 +53,7 @@
   }
  },
  "nigeria_note": "CBN selling rates dated 16 Dec are the latest available official benchmarks at 13:45 WAT 17 Dec. Nigeria parallel ranges combine four independent current-day observations per currency; explicit source timestamps ranged from 08:00 to 09:54 WAT on 17 Dec and extrema preserve cross-source dispersion. Aggregated from multiple independent market sources. Indicative, not executable quotes. Premium = parallel buying midpoint ÷ CBN selling rate − 1.",
- "nigeria_market_note": "Four independent current-day observations per currency were retained as ranges. GBP buy and EUR buy cross the 1.5% dispersion review gate; the documented spans reflect genuine differences among current retail-market methodologies rather than a single executable quote.",
+ "nigeria_market_note": "Four independent current-day observations per currency were retained as ranges. GBP buy and EUR buy cross the 1.5% dispersion review gate; the documented spans reflect genuine differences among current retail-market methodologies rather than a single executable quote. Aggregated from multiple independent market sources.",
  "markets": {
   "Ghana": {
    "symbol": "GH₵",
