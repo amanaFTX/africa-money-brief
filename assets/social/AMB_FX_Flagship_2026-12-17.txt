@@ -6,48 +6,58 @@ Africa’s latest official and parallel-market currency references across Nigeri
 USD — Local currency per US$1
 
 🇳🇬 Official: ₦1,399.38 (16 Dec; CBN NFEM)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,510–1,525 | Sell ₦1,523–1,540
+📊 AMB midpoint: ₦1,524.50 | Parallel-buy premium: +8.44%
 
 🇬🇭 GH₵11.9700 (16 Dec)
 🇰🇪 KSh130.4100 (17 Dec)
-🇿🇦 R17.5563 (15 Dec)
-🇪🇬 E£54.2417 (15 Dec)
+🇿🇦 R17.6844 (17 Dec)
+🇪🇬 E£54.1531 (17 Dec)
 
 GBP — Local currency per £1
 
 🇳🇬 Official: ₦1,786.59 (16 Dec; CBN published selling)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,900–1,930 | Sell ₦1,942–1,961
+📊 AMB midpoint: ₦1,933.25 | Parallel-buy premium: +7.19%
 
 🇬🇭 GH₵15.2450 (16 Dec)
 🇰🇪 KSh166.5200 (17 Dec)
-🇿🇦 R22.5493 (15 Dec)
-🇪🇬 E£69.6220 (15 Dec)
+🇿🇦 R22.5777 (17 Dec)
+🇪🇬 E£68.8854 (17 Dec)
 
 EUR — Local currency per €1
 
 🇳🇬 Official: ₦1,498.60 (16 Dec; CBN published selling)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,560–1,610 | Sell ₦1,616–1,626
+📊 AMB midpoint: ₦1,603.00 | Parallel-buy premium: +5.77%
 
 🇬🇭 GH₵12.7766 (16 Dec)
 🇰🇪 KSh139.5900 (17 Dec)
-🇿🇦 R18.8564 (15 Dec)
-🇪🇬 E£58.2231 (15 Dec)
+🇿🇦 R18.9029 (17 Dec)
+🇪🇬 E£57.9357 (17 Dec)
+
+NIGERIA MARKET NOTE
+
+Four independent current-day observations per currency were retained as ranges. GBP buy and EUR buy cross the 1.5% dispersion review gate; the documented spans reflect genuine differences among current retail-market methodologies rather than a single executable quote. Aggregated from multiple independent market sources.
 
 📊 MARKET INSIGHT
 
-Nigeria: parallel-market premiums are not published in this edition because verified current independent observations were unavailable. CBN benchmarks shown are the latest available (16 Dec).
+Nigeria’s indicative parallel-buy premiums against the latest CBN selling benchmarks:
+
+• USD: +8.44%
+• GBP: +7.19%
+• EUR: +5.77%
+
+USD carries the widest premium. EUR carries the narrowest.
 
 Cross-market change since the previous Flagship:
 
 • Ghana: moves were mixed; the largest was USD (+0.59%).
 • Kenya: moves were mixed; the largest was GBP (-0.43%).
+• South Africa: the rand weakened across USD, GBP and EUR versus the 15 Dec reference; the largest move was against USD (0.73%).
+• Egypt: the pound strengthened across USD, GBP and EUR versus the 15 Dec reference; the largest move was against GBP (1.06%).
 
-Official reference dates: Ghana 16 Dec; Kenya 17 Dec; South Africa 15 Dec; Egypt 15 Dec.
-South Africa: 15 Dec figures carried forward with their true effective date.
-Egypt: 15 Dec figures carried forward with their true effective date.
+Official reference dates: Ghana 16 Dec; Kenya 17 Dec; South Africa 17 Dec; Egypt 17 Dec.
 
 SOURCES & METHODOLOGY
 
