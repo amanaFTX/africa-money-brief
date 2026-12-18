@@ -1,0 +1,39 @@
+🌍 AFRICA MONEY BRIEF | FX EARLY LOOK
+📅 Friday, 18 December 2026 · pre-market
+
+Previous-close and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
+
+🇳🇬 NIGERIA
+• USD: ₦1,396.71 (17 Dec; CBN NFEM) -0.19% vs 16 Dec
+• GBP: ₦1,784.86 (17 Dec; CBN published selling) -0.10% vs 16 Dec
+• EUR: ₦1,496.30 (17 Dec; CBN published selling) -0.15% vs 16 Dec
+
+Parallel-market ranges are withheld this morning: fewer than two independent current observations could be verified, so no premium is shown.
+
+🇬🇭 GHANA (17 Dec)
+US$1 = GH₵11.9300 | £1 = GH₵15.2352 | €1 = GH₵12.7390
+Bank of Ghana interbank mid-rates; the cedi was firmer by 0.33% against the US dollar versus the 16 Dec reference.
+
+🇰🇪 KENYA (17 Dec)
+US$1 = KSh130.4100 | £1 = KSh166.5200 | €1 = KSh139.5900
+CBK commercial-banks’ average closing rates (not a standalone buy or sell quote).
+
+🇿🇦 SOUTH AFRICA (17 Dec)
+US$1 = R17.6844 | £1 = R22.5777 | €1 = R18.9029
+CARRIED FORWARD with true effective date 17 Dec: latest verified SARB HomePageRates weighted-average bank set, verified 13:45 WAT 17 Dec. SARB could not be retrieved at 06:15 WAT 18 Dec (network access blocked).
+
+🇪🇬 EGYPT (17 Dec)
+US$1 = E£54.1531 | £1 = E£68.8854 | €1 = E£57.9357
+CARRIED FORWARD with true effective date 17 Dec: latest verified CBE official average-market buy/sell midpoints (USD 54.0831/54.2230, GBP 68.7883/68.9825, EUR 57.8581/58.0132), verified 13:45 WAT 17 Dec. CBE could not be retrieved at 06:15 WAT 18 Dec (network access blocked).
+
+SOURCES & METHODOLOGY
+
+Official rates: latest available central-bank reference rates (CBN, Bank of Ghana, CBK, SARB, CBE), with effective dates indicated. Ghana and Egypt figures are midpoints of published buy/sell rates.
+
+Nigeria parallel-market rates: not published in this edition. When available: Aggregated from multiple independent market sources.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice. The Flagship edition follows after verification.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets
