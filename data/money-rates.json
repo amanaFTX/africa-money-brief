@@ -1,6 +1,6 @@
 {
   "schema": "amb-money-rates/1",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-18",
   "countries": {
     "NG": {
       "name": "Nigeria",
@@ -14,36 +14,36 @@
         "src": "CBN MPC decisions page, 23–24 Nov 2026"
       },
       "inflation": {
-        "rate": 14.06,
-        "period": "Oct 2026",
-        "src": "NBS (released 16 Nov)"
+        "rate": 13.92,
+        "period": "Nov 2026",
+        "src": "NBS November 2026 CPI report (as reported by press, mid-December)"
       },
       "bills": {
         "basis": "discount",
-        "auction": "2026-12-09",
-        "src": "CBN/DMO primary auction, 9 Dec (stop rates as reported by press and research notes; official release not retrieved)",
+        "auction": "2026-12-16",
+        "src": "CBN/DMO primary auction, 16 Dec (stop rates as reported by press; official release not retrieved)",
         "src_url": "https://www.dmo.gov.ng/",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 16.34,
-            "prev": 16.29,
-            "alloc": "₦59.18bn allotted of ₦100bn offered"
+            "rate": 16.49,
+            "prev": 16.34,
+            "alloc": "₦80.01bn allotted of ₦100bn offered"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 16.59,
-            "prev": 16.35,
-            "alloc": "₦21.97bn allotted of ₦100bn offered"
+            "rate": 16.66,
+            "prev": 16.59,
+            "alloc": "₦58.87bn allotted of ₦100bn offered"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 17.75,
-            "prev": 16.99,
-            "alloc": "About ₦1.77tn allotted of ₦600bn offered; about ₦2.07tn subscribed"
+            "rate": 17.85,
+            "prev": 17.75,
+            "alloc": "About ₦1.95tn allotted of ₦800bn offered; about ₦3.54tn subscribed"
           }
         ]
       },
@@ -146,30 +146,30 @@
       },
       "bills": {
         "basis": "interest",
-        "auction": "2026-12-03",
-        "src": "Bank of Ghana tender 2036 of 3 Dec (issue date 7 Dec)",
-        "src_url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/Auctresults-2036.pdf",
+        "auction": "2026-12-11",
+        "src": "Bank of Ghana tender 2037 of 11 Dec (issue date 14 Dec)",
+        "src_url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/Auctresult2037.pdf",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 4.7292,
-            "prev": 4.5405,
-            "alloc": "Interest rate (discount rate 4.6740%)"
+            "rate": 4.7631,
+            "prev": 4.7292,
+            "alloc": "Interest rate (discount rate 4.7071%)"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 6.1004,
-            "prev": 6.1065,
-            "alloc": "Interest rate (discount rate 5.9198%)"
+            "rate": 6.0958,
+            "prev": 6.1004,
+            "alloc": "Interest rate (discount rate 5.9155%)"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 9.4198,
-            "prev": 9.3994,
-            "alloc": "Interest rate (discount rate 8.6089%)"
+            "rate": 9.8692,
+            "prev": 9.4198,
+            "alloc": "Interest rate (discount rate 8.9826%)"
           }
         ]
       },
@@ -283,9 +283,9 @@
         "src": "SARB MPC statement, 19 Nov 2026"
       },
       "inflation": {
-        "rate": 5.2,
-        "period": "Oct 2026",
-        "src": "Stats SA (released 18 Nov)"
+        "rate": 5.4,
+        "period": "Nov 2026",
+        "src": "Stats SA November 2026 CPI (as reported 15 Dec)"
       },
       "bills": null,
       "deposits": {
