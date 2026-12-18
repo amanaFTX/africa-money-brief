@@ -25,7 +25,7 @@
    "value_label": "Latest available benchmark (CBN, 17 Dec). Parallel not sourced: BLOCKED_SOURCE (only one independent observation reachable; two required)"
   }
  },
- "nigeria_note": "CBN selling rates dated 17 Dec are the latest available benchmarks at 11:50 WAT 18 Dec. Nigeria parallel-market ranges are not shown: fewer than two independent observations were available (BLOCKED_SOURCE). Aggregated from multiple independent market sources when published. Premium = parallel buying midpoint ÷ CBN selling rate − 1.",
+ "nigeria_note": "CBN selling rates dated 17 Dec are the latest available benchmarks at 11:35 WAT 18 Dec. Nigeria parallel-market ranges are not shown: fewer than two independent observations were available (BLOCKED_SOURCE). Aggregated from multiple independent market sources when published. Premium = parallel buying midpoint ÷ CBN selling rate − 1.",
  "nigeria_market_note": "Nigeria parallel-market observations are withheld pending a second independent source; no figure is estimated or carried forward.",
  "markets": {
   "Ghana": {
@@ -36,7 +36,7 @@
     "GBP": 15.2352,
     "EUR": 12.739
    },
-   "note": "Bank of Ghana Daily Interbank FX mid-rates dated 17 Dec, the latest dated table at 11:50 WAT 18 Dec (buy/sell USD 11.9240/11.9360, GBP 15.2270/15.2434, EUR 12.7327/12.7453)."
+   "note": "Bank of Ghana Daily Interbank FX mid-rates dated 17 Dec, the latest dated table at 11:35 WAT 18 Dec (buy/sell USD 11.9240/11.9360, GBP 15.2270/15.2434, EUR 12.7327/12.7453)."
   },
   "Kenya": {
    "symbol": "KSh",
@@ -56,7 +56,7 @@
     "GBP": 22.5777,
     "EUR": 18.9029
    },
-   "note": "CARRIED FORWARD with true effective date 17 Dec: latest verified SARB HomePageRates weighted-average bank set. The SARB endpoint was blocked by network policy at 11:50 WAT 18 Dec and could not be refreshed."
+   "note": "CARRIED FORWARD with true effective date 17 Dec: latest verified SARB HomePageRates weighted-average bank set. The SARB endpoint was blocked by network policy at 11:35 WAT 18 Dec and could not be refreshed."
   },
   "Egypt": {
    "symbol": "E£",
@@ -66,12 +66,12 @@
     "GBP": 68.8854,
     "EUR": 57.9357
    },
-   "note": "CARRIED FORWARD with true effective date 17 Dec: latest verified CBE official average-market buy/sell midpoints (USD 54.0831/54.2230, GBP 68.7883/68.9825, EUR 57.8581/58.0132). CBE returned 'Request Rejected' at 11:50 WAT 18 Dec."
+   "note": "CARRIED FORWARD with true effective date 17 Dec: latest verified CBE official average-market buy/sell midpoints (USD 54.0831/54.2230, GBP 68.7883/68.9825, EUR 57.8581/58.0132). CBE returned 'Request Rejected' at 11:35 WAT 18 Dec."
   }
  },
  "markets_note": "Latest official reference values with effective dates: Ghana BoG interbank mid-rates (17 Dec); Kenya CBK commercial-banks' average closing rates (18 Dec page stamp; not a standalone buy or sell quote); South Africa SARB and Egypt CBE carried forward from the verified 17 Dec sets.",
- "verified_at_wat": "2026-12-18T11:50:00+01:00",
- "nigeria_market_note_short": "Parallel withheld (BLOCKED_SOURCE) · verified 11:50 WAT · indicative",
+ "verified_at_wat": "2026-12-18T11:35:00+01:00",
+ "nigeria_market_note_short": "Parallel withheld (BLOCKED_SOURCE) · verified 11:35 WAT · indicative",
  "method": "premium_pct = (parallel buying midpoint / CBN selling rate - 1) x 100",
  "parallel_source": "Aggregated from multiple independent market sources.",
  "official_sources": "Central Bank of Nigeria and national official reference tables"
