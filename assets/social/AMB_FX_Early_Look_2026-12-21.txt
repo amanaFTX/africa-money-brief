@@ -1,14 +1,19 @@
 🌍 AFRICA MONEY BRIEF | FX EARLY LOOK
 📅 Monday, 21 December 2026 · pre-market
 
-Previous-close and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
+Current-day early observations and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
 
 🇳🇬 NIGERIA
 • USD: ₦1,396.99 (18 Dec; CBN NFEM) +0.02% vs 17 Dec
 • GBP: ₦1,788.15 (18 Dec; CBN published selling) +0.18% vs 17 Dec
 • EUR: ₦1,496.03 (18 Dec; CBN published selling) -0.02% vs 17 Dec
 
-Parallel-market ranges are withheld this morning: fewer than two independent current observations could be verified, so no premium is shown.
+Nigeria parallel-market observations (current-day early; not live opening quotes):
+• USD: Buy ₦1,522–1,528 | Sell ₦1,527–1,533 | AMB midpoint ₦1,527.50 | Parallel-buy premium +9.16%
+• GBP: Buy ₦1,931–1,939 | Sell ₦1,951–1,959 | AMB midpoint ₦1,945.00 | Parallel-buy premium +8.21%
+• EUR: Buy ₦1,602–1,608 | Sell ₦1,622–1,628 | AMB midpoint ₦1,615.00 | Parallel-buy premium +7.28%
+
+Aggregated from multiple independent market sources. Three independent current-day early observations checked at 08:02 WAT on 21 Dec; sources showed explicit update times from 01:07 to 04:07 WAT. The ranges preserve cross-source and location differences rather than force a single quote.
 
 🇬🇭 GHANA (18 Dec)
 US$1 = GH₵12.0000 | £1 = GH₵15.3318 | €1 = GH₵12.8150
@@ -20,17 +25,17 @@ CBK commercial-banks’ average closing rates (not a standalone buy or sell quot
 
 🇿🇦 SOUTH AFRICA (18 Dec)
 US$1 = R17.7141 | £1 = R22.6608 | €1 = R18.9957
-CARRIED FORWARD with true effective date 18 Dec: latest verified SARB HomePageRates weighted-average bank set (verified in the 18 Dec Flagship). The SARB endpoint was not reachable from the preparation environment at 06:10 WAT 21 Dec.
+Latest available SARB HomePageRates weighted-average bank set dated 18 Dec, independently retrieved at 08:02 WAT 21 Dec.
 
 🇪🇬 EGYPT (17 Dec)
 US$1 = E£54.1531 | £1 = E£68.8854 | €1 = E£57.9357
-CARRIED FORWARD with true effective date 17 Dec: latest verified CBE official average-market buy/sell midpoints (USD 54.0831/54.2230, GBP 68.7883/68.9825, EUR 57.8581/58.0132). The CBE table was rejected/unavailable at 06:10 WAT 21 Dec.
+CARRIED FORWARD with true effective date 17 Dec: latest verified CBE official average-market buy/sell midpoints (USD 54.0831/54.2230, GBP 68.7883/68.9825, EUR 57.8581/58.0132). The direct CBE table remained unavailable at 08:02 WAT 21 Dec; the official CBE homepage and indexed search result still identified 17 Dec as the latest set.
 
 SOURCES & METHODOLOGY
 
 Official rates: latest available central-bank reference rates (CBN, Bank of Ghana, CBK, SARB, CBE), with effective dates indicated. Ghana and Egypt figures are midpoints of published buy/sell rates.
 
-Nigeria parallel-market rates: not published in this edition. When available: Aggregated from multiple independent market sources.
+Nigeria parallel-market rates: Aggregated from multiple independent market sources; current-day early observations are explicitly time-labeled and are not live opening quotes.
 
 Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice. The Flagship edition follows after verification.
 
