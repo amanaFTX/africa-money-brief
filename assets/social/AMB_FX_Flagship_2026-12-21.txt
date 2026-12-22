@@ -6,52 +6,56 @@ Africa’s latest official and parallel-market currency references across Nigeri
 USD — Local currency per US$1
 
 🇳🇬 Official: ₦1,396.99 (18 Dec; CBN NFEM)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,522–1,526 | Sell ₦1,527–1,531
+📊 AMB midpoint: ₦1,526.50 | Parallel-buy premium: +9.09%
 
 🇬🇭 GH₵12.0000 (18 Dec)
-🇰🇪 KSh130.3600 (21 Dec)
+🇰🇪 KSh130.4900 (18 Dec)
 🇿🇦 R17.7141 (18 Dec)
-🇪🇬 E£54.1531 (17 Dec)
+🇪🇬 E£54.0912 (20 Dec)
 
 GBP — Local currency per £1
 
 🇳🇬 Official: ₦1,788.15 (18 Dec; CBN published selling)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,931–1,936 | Sell ₦1,951–1,955
+📊 AMB midpoint: ₦1,943.25 | Parallel-buy premium: +8.13%
 
 🇬🇭 GH₵15.3318 (18 Dec)
-🇰🇪 KSh166.5500 (21 Dec)
+🇰🇪 KSh166.1300 (18 Dec)
 🇿🇦 R22.6608 (18 Dec)
-🇪🇬 E£68.8854 (17 Dec)
+🇪🇬 E£69.0825 (20 Dec)
 
 EUR — Local currency per €1
 
 🇳🇬 Official: ₦1,496.03 (18 Dec; CBN published selling)
-🇳🇬 Parallel: Not sourced this edition
-📊 AMB midpoint and parallel-buy premium: not computed
+🇳🇬 Parallel: Buy ₦1,602–1,606 | Sell ₦1,622–1,626
+📊 AMB midpoint: ₦1,614.00 | Parallel-buy premium: +7.22%
 
 🇬🇭 GH₵12.8150 (18 Dec)
-🇰🇪 KSh139.2700 (21 Dec)
+🇰🇪 KSh139.6100 (18 Dec)
 🇿🇦 R18.9957 (18 Dec)
-🇪🇬 E£57.9357 (17 Dec)
+🇪🇬 E£57.6937 (20 Dec)
 
 NIGERIA MARKET NOTE
 
-Nigeria parallel buy/sell ranges withheld (insufficient independent observations); official CBN benchmarks only.
+Three independent current-day observations per currency were retained as ranges. Every buy and sell span is within the 1.5% dispersion review gate; rounded extrema preserve retail-market and location differences rather than force a single executable quote. Aggregated from multiple independent market sources.
 
 📊 MARKET INSIGHT
 
-Nigeria: parallel-market premiums are not published in this edition because verified current independent observations were unavailable. CBN benchmarks shown are the latest available (18 Dec).
+Nigeria’s indicative parallel-buy premiums against the latest CBN selling benchmarks:
+
+• USD: +9.09%
+• GBP: +8.13%
+• EUR: +7.22%
+
+USD carries the widest premium. EUR carries the narrowest.
 
 Cross-market change since the previous Flagship:
 
 • Ghana: the cedi weakened across USD, GBP and EUR versus the 17 Dec reference; the largest move was against GBP (0.63%).
-• Kenya: moves were mixed; the largest was GBP (+0.25%).
+• Egypt: moves were mixed; the largest was EUR (-0.42%).
 
-Official reference dates: Ghana 18 Dec; Kenya 21 Dec; South Africa 18 Dec; Egypt 17 Dec.
-South Africa: 18 Dec figures carried forward with their true effective date.
-Egypt: 17 Dec figures carried forward with their true effective date.
+Official reference dates: Ghana 18 Dec; Kenya 18 Dec; South Africa 18 Dec; Egypt 20 Dec.
 
 SOURCES & METHODOLOGY
 
