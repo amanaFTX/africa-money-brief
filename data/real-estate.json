@@ -1,7 +1,7 @@
 {
  "schema": "amb-real-estate/1",
- "as_of": "2026-12-16",
- "release": "Ghana review (16 Dec): no new qualifying yield records. New context: Knight Frank's Africa Report 2026/27 puts prime residential yields in Accra at 8-11% (average about 9%) and Grade A office rents at US$25-30 per m2 a month; it gives no yield definition, sample or publication date, so it is not entered in the tables. Rent payments accounted for 13.8% of Ghana's 5.4% inflation in November (Ghana Statistical Service, as reported 2 Dec), about 0.7 percentage points. For comparison, Ghana's 364-day Treasury bill paid 9.42% at the 3 Dec tender (Bank of Ghana, interest-rate basis). Accra stays 'collecting'",
+ "as_of": "2026-12-23",
+ "release": "Egypt review (23 Dec): no new qualifying district records, so Cairo stays 'collecting' and the five stored New Cairo, Mohandessin, Sheikh Zayed, 6th of October and Heliopolis entries are unchanged. New context, not entered in the tables: Knight Frank's Africa Report 2026/27 gives Egypt-wide yields on Grade A baskets of 7.5% for offices, 8% for retail and 5% for industrial (its data are dated H1 2025 to end-2025; no city or district split, no sample size). Using AMB's rule of thumb (net = gross minus 1.5 to 2.0 points), offices would net about 5.5-6.0% (payback roughly 17-18 years). Marsad Omran's Cairo Rent Price Index (Q2 2026, reported 22 Jul) puts median rent at EGP 10,000 a month, about US$185 at AMB's rate of 53.93 EGP per US$ (21 Dec 2026), from more than 18,000 rental listings across 26 neighbourhoods; rent per m2 runs from EGP 32 (Al-Salam) to EGP 500 (Zamalek). It covers rents only, so it gives no yield. For comparison, Egypt's key rate is 20% and urban inflation was 14.3% in November (AMB Money & Rates, as reported). Asking prices are not transaction prices",
  "grades": {
   "A": "Official or transaction-based index",
   "B": "Published research report",
