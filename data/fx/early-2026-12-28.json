@@ -94,8 +94,8 @@
     }
   },
   "markets_note": "Official references and effective dates: BoG interbank mid-rates (24 Dec); CBK commercial-banks’ average closing rates (24 Dec, not standalone buy or sell quotes); SARB weighted-average bank rates (24 Dec, carried forward); CBE Average Market Rate midpoints (23 Dec, carried forward).",
-  "verified_at_wat": "2026-12-28T06:20:00+01:00",
-  "nigeria_market_note_short": "1 early observation at 06:06 WAT · verified 06:20 WAT",
+  "verified_at_wat": "2026-12-28T06:11:00+01:00",
+  "nigeria_market_note_short": "1 early observation at 06:06 WAT · verified 06:11 WAT",
   "method": "premium_pct = (parallel buying midpoint / CBN selling rate - 1) x 100",
   "parallel_source": "Aggregated from multiple independent market sources.",
   "official_sources": "Central Bank of Nigeria and national official reference tables"
