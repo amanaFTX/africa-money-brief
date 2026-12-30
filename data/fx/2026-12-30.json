@@ -50,7 +50,7 @@
     }
   },
   "nigeria_note": "CBN official benchmarks effective 29 Dec (latest published; no 30 Dec CBN row yet): volume-weighted NFEM for USD and published selling rates for GBP/EUR. Aggregated from multiple independent market sources. One indicative 30 Dec observation per currency stamped 11:07 WAT; a second timestamped source could not be retrieved. Endpoints rounded to the nearest naira. Premium = (parallel buying midpoint ÷ CBN benchmark − 1) × 100.",
-  "nigeria_market_note": "One 30 Dec observation per currency stamped 11:07 WAT; verified 11:50 WAT. Aggregated from multiple independent market sources. Single-observation reading, not a cross-checked range. Indicative, not live executable prices.",
+  "nigeria_market_note": "One 30 Dec observation per currency stamped 11:07 WAT; verified 11:36 WAT. Aggregated from multiple independent market sources. Single-observation reading, not a cross-checked range. Indicative, not live executable prices.",
   "markets": {
     "Ghana": {
       "symbol": "GH₵",
@@ -94,8 +94,8 @@
     }
   },
   "markets_note": "Official references and effective dates: BoG interbank mid-rates (29 Dec); CBK commercial-banks’ average closing rates (24 Dec, newest on page; not standalone buy or sell quotes); SARB weighted-average bank rates (24 Dec, carried forward); CBE Average Market Rate midpoints (23 Dec, carried forward).",
-  "verified_at_wat": "2026-12-30T11:50:00+01:00",
-  "nigeria_market_note_short": "1 observation at 11:07 WAT · verified 11:50 WAT",
+  "verified_at_wat": "2026-12-30T11:36:00+01:00",
+  "nigeria_market_note_short": "1 observation at 11:07 WAT · verified 11:36 WAT",
   "method": "premium_pct = (parallel buying midpoint / CBN selling rate - 1) x 100",
   "parallel_source": "Aggregated from multiple independent market sources.",
   "official_sources": "Central Bank of Nigeria and national official reference tables"
