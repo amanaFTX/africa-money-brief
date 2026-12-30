@@ -1,7 +1,7 @@
 {
  "schema": "amb-real-estate/1",
- "as_of": "2026-12-23",
- "release": "Egypt review (23 Dec): no new qualifying district records, so Cairo stays 'collecting' and the five stored New Cairo, Mohandessin, Sheikh Zayed, 6th of October and Heliopolis entries are unchanged. New context, not entered in the tables: Knight Frank's Africa Report 2026/27 gives Egypt-wide yields on Grade A baskets of 7.5% for offices, 8% for retail and 5% for industrial (its data are dated H1 2025 to end-2025; no city or district split, no sample size). Using AMB's rule of thumb (net = gross minus 1.5 to 2.0 points), offices would net about 5.5-6.0% (payback roughly 17-18 years). Marsad Omran's Cairo Rent Price Index (Q2 2026, reported 22 Jul) puts median rent at EGP 10,000 a month, about US$185 at AMB's rate of 53.93 EGP per US$ (21 Dec 2026), from more than 18,000 rental listings across 26 neighbourhoods; rent per m2 runs from EGP 32 (Al-Salam) to EGP 500 (Zamalek). It covers rents only, so it gives no yield. For comparison, Egypt's key rate is 20% and urban inflation was 14.3% in November (AMB Money & Rates, as reported). Asking prices are not transaction prices",
+ "as_of": "2026-12-30",
+ "release": "Kigali review (30 Dec): no new qualifying district records, so Kigali stays 'collecting' and every stored city record is unchanged. Knight Frank's Africa Report 2026/27 has no Rwanda or Kigali yield, rent or price section. The only named research figures found for Kigali are from Cytonn's February 2018 report (residential yield 8.1%, offices 9.8%, retail 12.6%), which is far past AMB's 120-day freshness limit and is not used. No official or research-firm district index with listing counts was found, and no listing sample could be read under the 20-listing gate. Rwanda's central bank and statistics-office figures were not added this week because they could not be verified against the primary release. Asking prices are not transaction prices",
  "grades": {
   "A": "Official or transaction-based index",
   "B": "Published research report",
@@ -533,6 +533,18 @@
   {
    "item": "Q3 2026 Ghanaian listing-company rent index (published 2 Oct 2026)",
    "reason": "Rents only, no yields or per-zone listing counts; company's own listings; the publisher says quarterly changes are pending reconciliation against closed-quarter data. Fails the 20-listing gate."
+  },
+  {
+   "item": "Kigali residential, office and retail yields (Cytonn, Feb 2018: 8.1%, 9.8%, 12.6%)",
+   "reason": "Published 25 Feb 2018, about 106 months old (nearly 9 years), past the 120-day stale limit; city-wide, no district split."
+  },
+  {
+   "item": "Knight Frank Africa Report 2026/27, Rwanda",
+   "reason": "No Rwanda or Kigali yield, rent or price section found in the report text read; nothing to enter."
+  },
+  {
+   "item": "Kigali agency neighbourhood yield guide (updated 18 Nov 2026) and crowdsourced Kigali yield index (57 entries, 9 contributors)",
+   "reason": "No sample counts or method for the agency ranges; crowdsourced index is grade D with no districts; the two differ by far more than the 25% cross-source limit."
   }
  ]
 }
