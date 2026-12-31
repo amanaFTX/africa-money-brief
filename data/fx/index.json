@@ -674,6 +674,12 @@
    "type": "Early Look",
    "url": "fx.html#early-look-2026-12-25",
    "json": "data/fx/early-2026-12-25.json"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "Early Look",
+   "url": "fx.html#early-look-2026-12-31",
+   "json": "data/fx/early-2026-12-31.json"
   }
  ]
 }
