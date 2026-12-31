@@ -676,22 +676,10 @@
    "json": "data/fx/early-2026-12-25.json"
   },
   {
-   "date": "2026-12-25",
-   "type": "FX Flagship",
-   "url": "fx.html#flagship-2026-12-25",
-   "json": "data/fx/2026-12-25.json"
-  },
-  {
-   "date": "2026-12-28",
-   "type": "FX Flagship",
-   "url": "fx.html#flagship-2026-12-28",
-   "json": "data/fx/2026-12-28.json"
-  },
-  {
-   "date": "2026-12-28",
+   "date": "2026-12-31",
    "type": "Early Look",
-   "url": "fx.html#early-look-2026-12-28",
-   "json": "data/fx/early-2026-12-28.json"
+   "url": "fx.html#early-look-2026-12-31",
+   "json": "data/fx/early-2026-12-31.json"
   }
  ]
 }

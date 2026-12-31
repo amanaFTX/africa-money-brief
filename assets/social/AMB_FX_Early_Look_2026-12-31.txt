@@ -1,41 +1,41 @@
 🌍 AFRICA MONEY BRIEF | FX EARLY LOOK
 📅 Thursday, 31 December 2026 · pre-market
 
-Early observations and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
+Current-day early observations and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
 
 🇳🇬 NIGERIA
-• USD: ₦1,387.11 (30 Dec; CBN NFEM) -0.27% vs 29 Dec
-• GBP: ₦1,765.38 (30 Dec; CBN published selling) -0.72% vs 29 Dec
-• EUR: ₦1,472.42 (30 Dec; CBN published selling) -0.77% vs 29 Dec
+• USD: ₦1,387.11 (30 Dec; CBN NFEM) -0.92% vs 23 Dec
+• GBP: ₦1,765.38 (30 Dec; CBN published selling) -1.16% vs 23 Dec
+• EUR: ₦1,472.42 (30 Dec; CBN published selling) -1.49% vs 23 Dec
 
-Nigeria parallel-market observation (early, stamped 06:06 WAT on 31 Dec; indicative, not live opening quotes):
-• USD: Buy ₦1,485 | Sell ₦1,495 | AMB midpoint ₦1,490.00 | Parallel-buy premium +7.06%
-• GBP: Buy ₦1,895 | Sell ₦1,910 | AMB midpoint ₦1,902.50 | Parallel-buy premium +7.34%
-• EUR: Buy ₦1,565 | Sell ₦1,585 | AMB midpoint ₦1,575.00 | Parallel-buy premium +6.29%
+Nigeria parallel-market observations (current-day early; not live opening quotes):
+• USD: Buy ₦1,485–1,487 | Sell ₦1,495–1,502 | AMB midpoint ₦1,492.25 | Parallel-buy premium +7.13%
+• GBP: Buy ₦1,886–1,895 | Sell ₦1,905–1,910 | AMB midpoint ₦1,899.00 | Parallel-buy premium +7.09%
+• EUR: Buy ₦1,565–1,573 | Sell ₦1,585–1,589 | AMB midpoint ₦1,578.00 | Parallel-buy premium +6.56%
 
-Aggregated from multiple independent market sources. One indicative dealer-aggregation observation stamped 06:06 WAT on 31 Dec (early trade); second independent timestamped source not available (untimed second aggregator excluded); endpoints rounded to nearest naira.
+Aggregated from multiple independent market sources. Two indicative current-day early observations stamped 02:00 and 06:06 WAT on 31 Dec. The ranges preserve cross-source and location differences rather than force a single quote.
 
 🇬🇭 GHANA (30 Dec)
 US$1 = GH₵12.0200 | £1 = GH₵15.2720 | €1 = GH₵12.7379
-Bank of Ghana interbank mid-rates; the cedi was softer by 2.25% against the US dollar versus the 29 Dec reference.
+Bank of Ghana interbank mid-rates; the cedi was firmer by 0.12% against the US dollar versus the 23 Dec reference.
 
 🇰🇪 KENYA (29 Dec)
 US$1 = KSh129.9962 | £1 = KSh165.3811 | €1 = KSh138.0040
 CBK commercial-banks’ average closing rates (not a standalone buy or sell quote). USD/KES -0.04% versus the 24 Dec reference.
 
-🇿🇦 SOUTH AFRICA (24 Dec)
-US$1 = R17.7528 | £1 = R22.6588 | €1 = R18.9556
-CARRIED FORWARD: latest verified SARB HomePageRates weighted averages of banks’ daily rates at approximately 10:30 SAST, effective 24 Dec; SARB host not reachable this run.
+🇿🇦 SOUTH AFRICA (30 Dec)
+US$1 = R17.9490 | £1 = R22.8186 | €1 = R19.0439
+SARB weighted-average bank reference rates, effective 30 Dec; verified against HomePageRates.
 
-🇪🇬 EGYPT (23 Dec)
-US$1 = E£53.9089 | £1 = E£68.8855 | €1 = E£57.6966
-CARRIED FORWARD: latest verified CBE Average Market Rate midpoints, effective 23 Dec (USD 53.8589/53.9589, GBP 68.6819/69.0890, EUR 57.4791/57.9141); rounded half-up at four decimal places. A newer release could not be verified.
+🇪🇬 EGYPT (30 Dec)
+US$1 = E£53.4717 | £1 = E£68.0295 | €1 = E£56.7843
+CBE Average Market Rate buy/sell midpoints, effective 30 Dec; rounded to four decimals.
 
 SOURCES & METHODOLOGY
 
 Official rates: latest available central-bank reference rates (CBN, Bank of Ghana, CBK, SARB, CBE), with effective dates indicated. Ghana and Egypt figures are midpoints of published buy/sell rates.
 
-Nigeria parallel-market rates: Aggregated from multiple independent market sources; early observations are explicitly time-labeled and are not live opening quotes.
+Nigeria parallel-market rates: Aggregated from multiple independent market sources; current-day early observations are explicitly time-labeled and are not live opening quotes.
 
 Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice. The Flagship edition follows after verification.
 
