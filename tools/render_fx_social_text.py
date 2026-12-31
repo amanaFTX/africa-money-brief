@@ -84,7 +84,7 @@ def movement_insights(data, prior):
         else:
             direction = "was mixed"
         if direction == "was mixed":
-            out.append(f"• {market}: moves were mixed; the largest was {largest} ({moves[largest]:+.2f}%).")
+            out.append(f"• {market}: moves were mixed versus the {date_label(old['asof'])} reference; the largest was {largest} ({moves[largest]:+.2f}% in local currency per unit).")
         else:
             out.append(
                 f"• {market}: the {CURRENCY_NAMES[market]} {direction} across USD, GBP and EUR versus the "
@@ -150,15 +150,16 @@ def render(data):
         lines += [
             "📊 MARKET INSIGHT",
             "",
-            "Nigeria’s indicative parallel-buy premiums against the latest CBN selling benchmarks:",
+            "Nigeria’s indicative parallel-buy premiums against the latest official CBN benchmarks:",
             "",
             *[f"• {code}: {premium:+.2f}%" for premium, code in ranked],
             "",
             f"{ranked[0][1]} carries the widest premium. {spread_summary}",
         ]
-    moves = movement_insights(data, previous_edition(data["date"]))
+    prior = previous_edition(data["date"])
+    moves = movement_insights(data, prior)
     if moves:
-        lines += ["", "Cross-market change since the previous Flagship:", "", *moves]
+        lines += ["", f"Cross-market change versus the previous Flagship ({date_label(prior['date'])} edition; not daily moves):", "", *moves]
     freshness = "; ".join(f"{m} {date_label(v['asof'])}" for m, v in data["markets"].items())
     carry_forwards = [
         f"{market}: {date_label(values['asof'])} figures carried forward with their true effective date."
@@ -172,13 +173,13 @@ def render(data):
         "",
         "SOURCES & METHODOLOGY",
         "",
-        "Official rates: Latest available central-bank reference rates, with effective dates indicated.",
+        "Official rates: Latest verified central-bank benchmarks, not live quotes. Kenya uses CBK commercial-banks’ average closing rates, not standalone buy or sell quotes.",
         "",
         "Nigeria parallel-market rates: Aggregated from multiple independent market sources.",
         "",
         "AMB midpoint: Average of the parallel buy-range and sell-range midpoints.",
         "",
-        "Parallel-buy premium (%) = (parallel buying midpoint ÷ CBN selling rate − 1) × 100.",
+        "Parallel-buy premium (%) = (parallel buying midpoint ÷ official CBN benchmark − 1) × 100.",
         "",
         "Nigeria’s USD benchmark is the CBN NFEM rate; GBP and EUR use the CBN’s published selling rows for the same effective date.",
         "",

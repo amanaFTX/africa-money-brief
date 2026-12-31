@@ -47,7 +47,7 @@ def validate(j,p):
 CBNL="<a href='https://www.cbn.gov.ng/rates/ExchRateByCurrency.html'>CBN ↗</a>"
 def basis(c,v):
     if v['official_basis']=='CBN selling rate (NFEM)':
-        return f"<p class='basis'>CBN NFEM rate (volume-weighted; the CBN’s official selling rate for the day), {dlabel(v['official_rate_date'])}. The premium uses this rate. Source: {CBNL}</p>"
+        return f"<p class='basis'>CBN NFEM rate (official volume-weighted benchmark), {dlabel(v['official_rate_date'])}. The premium uses this rate. Source: {CBNL}</p>"
     if v['official_basis']=='CBN published selling rate':
         return f"<p class='basis'>CBN published selling rate, {dlabel(v['official_rate_date'])}. The premium uses this rate. Source: {CBNL}</p>"
     chk=v.get('cbn_check'); ck=f" Check: the CBN’s own {dlabel(chk['date'])} selling rate was ₦{f(chk['rate'])} ({chk['pct']:.2f}% away)." if chk else ''
@@ -73,9 +73,9 @@ def flagship(j,latest=True):
     return f'''<section class="section" id="{eid}"><p class="eyebrow">FX FLAGSHIP · EDITION {dlabel(j['date']).upper()} {D(j['date']).year}{sfx}</p><h2 class="h2s" style="margin-top:8px">Nigeria — official vs parallel</h2>
 <p class="lead">Local currency per one unit of foreign currency. Every figure carries its effective date.{note}</p>
 {''.join(panel(c,j['nigeria'][c]) for c in ['USD','GBP','EUR'])}
-<p class="fine">{j.get('nigeria_market_note','Parallel observations: aggregated from multiple independent market sources; rates vary by location and transaction size.')} Premium = parallel buying midpoint ÷ CBN selling rate − 1. Indicative only; not FX advice.</p>
+<p class="fine">{j.get('nigeria_market_note','Parallel observations: aggregated from multiple independent market sources; rates vary by location and transaction size.')} Premium (%) = (parallel buying midpoint ÷ official CBN benchmark − 1) × 100. Indicative only; not FX advice.</p>
 <h2 class="h2s">Africa cross-markets — official rates</h2>{mtable(j)}
-<p class="fine">{j.get('markets_note','Reference values as published by each central bank or authorized institution, with their effective dates.')} Primary sources: <a href="https://www.cbn.gov.ng/rates/ExchRateByCurrency.html">CBN</a> · <a href="https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/">Bank of Ghana</a> · <a href="https://www.centralbank.go.ke/cbk-indicative-rates/">CBK</a> · <a href="https://www.resbank.co.za/en/home/what-we-do/statistics/key-statistics/current-market-rates">SARB</a> · <a href="https://www.cbe.org.eg/en/economic-research/statistics/cbe-exchange-rates">CBE</a>.</p>
+<p class="fine">{j.get('markets_note','Reference values as published by each central bank or authorized institution, with their effective dates.')} Primary sources: <a href="https://www.cbn.gov.ng/rates/ExchRateByCurrency.html">CBN</a> · <a href="https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/">Bank of Ghana</a> · <a href="https://centralbank.go.ke/statistics/daily-kes-exchange-rates/">CBK</a> · <a href="https://www.resbank.co.za/en/home/what-we-do/statistics/key-statistics/current-market-rates">SARB</a> · <a href="https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates">CBE</a>.</p>
 <div class="btns"><a class="btn" href="data/fx/{j['date']}.json">Download this edition (JSON)</a><a class="ghost" href="data/fx/series.csv">CSV</a><a class="ghost" href="archive.html">All editions</a></div></section>'''
 def earlier(eds,latest):
     out=''
@@ -89,11 +89,11 @@ def bcell(v):
 def board(j):
     rows=''.join(f"<div class=\"r\"><div>{c}/NGN<small>{'CBN NFEM' if v['official_basis']=='CBN selling rate (NFEM)' else ('CBN published' if v['official_basis'].startswith('CBN') else 'Derived')} ₦{f(v['official_selling_rate'])} · {dlabel(v['official_rate_date'])}</small></div><strong>{bcell(v)}</strong></div>" for c,v in ((c,j['nigeria'][c]) for c in ['USD','GBP','EUR']))
     sfx=' (corrected)' if j.get('label_suffix') else ''
-    return f'<div class="board"><div class="boardtop"><span>NIGERIA · PARALLEL BUY MIDPOINT</span><span class="live">EDITION {dlabel(j["date"]).upper()}</span></div><div id="mini">{rows}</div><p id="verified">Premium = parallel buying midpoint ÷ CBN selling rate − 1. Edition {dlabel(j["date"])}{sfx}. Indicative only.</p></div>'
+    return f'<div class="board"><div class="boardtop"><span>NIGERIA · PARALLEL BUY MIDPOINT</span><span class="live">EDITION {dlabel(j["date"]).upper()}</span></div><div id="mini">{rows}</div><p id="verified">Premium (%) = (parallel buy midpoint ÷ official CBN benchmark − 1) × 100. Edition {dlabel(j["date"])}{sfx}. Indicative only.</p></div>'
 def glance(j):
     m=''.join(f"<div class=\"metric\"><small>{c} / NGN</small><strong>{'—' if v.get('_np') else format(v['premium_pct'],'+.2f')+'%'}</strong><span>{'Parallel not sourced; CBN ₦'+f(v['official_selling_rate']) if v.get('_np') else 'Parallel buy mid ₦'+f(v['_bm'])+' vs CBN ₦'+f(v['official_selling_rate'])}</span></div>" for c,v in ((c,j['nigeria'][c]) for c in ['USD','GBP','EUR']))
     sfx=' (corrected)' if j.get('label_suffix') else ''
-    return f'<div class="v2"><section class="section"><div class="heading"><div><p class="eyebrow">TODAY AT A GLANCE</p><h2>Premium: parallel buy vs CBN selling rate</h2></div><p>Edition {dlabel(j["date"])} {D(j["date"]).year}{sfx}. CBN NFEM rate for USD; GBP and EUR as dated. <a href="fx.html" style="color:var(--gold)">Full FX brief →</a></p></div><div class="dashgrid">{m}<div class="metric"><small>Coverage</small><strong>5 markets</strong><span>NG · GH · KE · ZA · EG</span></div></div></section></div>'
+    return f'<div class="v2"><section class="section"><div class="heading"><div><p class="eyebrow">TODAY AT A GLANCE</p><h2>Premium: parallel buy vs official CBN benchmark</h2></div><p>Edition {dlabel(j["date"])} {D(j["date"]).year}{sfx}. CBN NFEM rate for USD; GBP and EUR as dated. <a href="fx.html" style="color:var(--gold)">Full FX brief →</a></p></div><div class="dashgrid">{m}<div class="metric"><small>Coverage</small><strong>5 markets</strong><span>NG · GH · KE · ZA · EG</span></div></div></section></div>'
 def archive(idx):
     def row(e):
         k='Flagship' if 'Flagship' in e['type'] else 'Early Look'

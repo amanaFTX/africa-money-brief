@@ -1,0 +1,79 @@
+🌍 AFRICA MONEY BRIEF | FX FLAGSHIP
+📅 Thursday, 31 December 2026
+
+Africa’s latest official and parallel-market currency references across Nigeria, Ghana, Kenya, South Africa and Egypt. Each rate carries its effective date.
+
+USD — Local currency per US$1
+
+🇳🇬 Official: ₦1,387.11 (30 Dec; CBN NFEM)
+🇳🇬 Parallel: Buy ₦1,488–1,495 | Sell ₦1,503–1,505
+📊 AMB midpoint: ₦1,497.75 | Parallel-buy premium: +7.53%
+
+🇬🇭 GH₵12.0200 (30 Dec)
+🇰🇪 KSh129.9962 (29 Dec)
+🇿🇦 R18.0266 (31 Dec)
+🇪🇬 E£53.4717 (30 Dec)
+
+GBP — Local currency per £1
+
+🇳🇬 Official: ₦1,765.38 (30 Dec; CBN published selling)
+🇳🇬 Parallel: Buy ₦1,870–1,888 | Sell ₦1,890–1,907
+📊 AMB midpoint: ₦1,888.75 | Parallel-buy premium: +6.44%
+
+🇬🇭 GH₵15.2720 (30 Dec)
+🇰🇪 KSh165.3811 (29 Dec)
+🇿🇦 R22.8658 (31 Dec)
+🇪🇬 E£68.0295 (30 Dec)
+
+EUR — Local currency per €1
+
+🇳🇬 Official: ₦1,472.42 (30 Dec; CBN published selling)
+🇳🇬 Parallel: Buy ₦1,545–1,575 | Sell ₦1,565–1,591
+📊 AMB midpoint: ₦1,569.00 | Parallel-buy premium: +5.95%
+
+🇬🇭 GH₵12.7379 (30 Dec)
+🇰🇪 KSh138.0040 (29 Dec)
+🇿🇦 R19.0649 (31 Dec)
+🇪🇬 E£56.7843 (30 Dec)
+
+NIGERIA MARKET NOTE
+
+Two indicative 31 Dec observations at 11:46 and 12:00 WAT. Aggregated from multiple independent market sources. EUR has a wider cross-source spread (₦30 on buy, ₦26 on sell); the range preserves both timings. These are not live executable quotes.
+
+📊 MARKET INSIGHT
+
+Nigeria’s indicative parallel-buy premiums against the latest official CBN benchmarks:
+
+• USD: +7.53%
+• GBP: +6.44%
+• EUR: +5.95%
+
+USD carries the widest premium. EUR carries the narrowest.
+
+Cross-market change versus the previous Flagship (24 Dec edition; not daily moves):
+
+• Ghana: the cedi strengthened across USD, GBP and EUR versus the 23 Dec reference; the largest move was against EUR (0.86%).
+• Kenya: the shilling strengthened across USD, GBP and EUR versus the 24 Dec reference; the largest move was against EUR (0.68%).
+• South Africa: the rand weakened across USD, GBP and EUR versus the 23 Dec reference; the largest move was against USD (1.05%).
+• Egypt: the pound strengthened across USD, GBP and EUR versus the 23 Dec reference; the largest move was against EUR (1.58%).
+
+Official reference dates: Ghana 30 Dec; Kenya 29 Dec; South Africa 31 Dec; Egypt 30 Dec.
+Egypt: 30 Dec figures carried forward with their true effective date.
+
+SOURCES & METHODOLOGY
+
+Official rates: Latest verified central-bank benchmarks, not live quotes. Kenya uses CBK commercial-banks’ average closing rates, not standalone buy or sell quotes.
+
+Nigeria parallel-market rates: Aggregated from multiple independent market sources.
+
+AMB midpoint: Average of the parallel buy-range and sell-range midpoints.
+
+Parallel-buy premium (%) = (parallel buying midpoint ÷ official CBN benchmark − 1) × 100.
+
+Nigeria’s USD benchmark is the CBN NFEM rate; GBP and EUR use the CBN’s published selling rows for the same effective date.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets

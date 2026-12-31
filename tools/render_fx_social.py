@@ -151,7 +151,7 @@ def render(data, output):
         draw.text((887, y + 8), age, font=font(13, True), fill=GREEN if age == "TODAY" else GOLD)
 
     if not early:
-        footer = "Premium = parallel buying midpoint ÷ CBN selling rate − 1."
+        footer = "Premium (%) = (parallel buy midpoint ÷ official CBN benchmark − 1) × 100."
     elif "current-day" in data.get("nigeria_market_note_short", "").lower():
         footer = "Current-day early / latest-benchmark reference · not live quotes · Kenya = CBK avg closing rates."
     else:
