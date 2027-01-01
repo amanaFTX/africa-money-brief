@@ -1,6 +1,6 @@
 {
   "schema": "amb-money-rates/1",
-  "as_of": "2026-12-25",
+  "as_of": "2027-01-01",
   "countries": {
     "NG": {
       "name": "Nigeria",
@@ -146,30 +146,30 @@
       },
       "bills": {
         "basis": "interest",
-        "auction": "2026-12-18",
-        "src": "Bank of Ghana tender 2038 of 18 Dec (issue date 21 Dec)",
-        "src_url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/Auctresult2038.pdf",
+        "auction": "2026-12-24",
+        "src": "Bank of Ghana tender 2039 of 24 Dec (issue date 28 Dec)",
+        "src_url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/Auctresult2039_N.pdf",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 4.83,
-            "prev": 4.7631,
-            "alloc": "Interest rate (discount rate 4.7723%)"
+            "rate": 4.8257,
+            "prev": 4.83,
+            "alloc": "Interest rate (discount rate 4.7681%)"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 6.1005,
-            "prev": 6.0958,
-            "alloc": "Interest rate (discount rate 5.9199%)"
+            "rate": 6.087,
+            "prev": 6.1005,
+            "alloc": "Interest rate (discount rate 5.9073%)"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 9.938,
-            "prev": 9.8692,
-            "alloc": "Interest rate (discount rate 9.0396%)"
+            "rate": 9.9757,
+            "prev": 9.938,
+            "alloc": "Interest rate (discount rate 9.0709%)"
           }
         ]
       },
@@ -221,29 +221,29 @@
       },
       "bills": {
         "basis": "interest",
-        "auction": "2026-12-24",
-        "src": "CBK auction results, 24 Dec 2026 (weighted average rate of accepted bids)",
-        "src_url": "https://centralbank.go.ke/wp-content/uploads/media/RESULTS-2713-091-2687-182-2643-364-DATED-21-12-2026.pdf",
+        "auction": "2026-12-31",
+        "src": "CBK auction results, 31 Dec 2026 (weighted average rate of accepted bids; issue date 28 Dec per the results file)",
+        "src_url": "https://centralbank.go.ke/wp-content/uploads/media/RESULTS-2714-091-2688-182-2644-364-DATED-28-12-2026.pdf",
         "tenors": [
           {
             "t": "91-day",
             "days": 91,
-            "rate": 8.7493,
-            "prev": 8.749,
+            "rate": 8.7471,
+            "prev": 8.7493,
             "alloc": "Average interest rate"
           },
           {
             "t": "182-day",
             "days": 182,
-            "rate": 8.8048,
-            "prev": 8.8082,
+            "rate": 8.794,
+            "prev": 8.8048,
             "alloc": "Average interest rate"
           },
           {
             "t": "364-day",
             "days": 364,
-            "rate": 8.9987,
-            "prev": 8.9871,
+            "rate": 8.9824,
+            "prev": 8.9987,
             "alloc": "Average interest rate"
           }
         ]
