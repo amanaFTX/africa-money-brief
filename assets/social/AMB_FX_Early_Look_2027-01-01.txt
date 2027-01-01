@@ -1,0 +1,44 @@
+🌍 AFRICA MONEY BRIEF | FX EARLY LOOK
+📅 Friday, 1 January 2027 · pre-market
+
+Current-day early observations and latest-benchmark references across Nigeria, Ghana, Kenya, South Africa and Egypt. These are not live opening quotes; each figure carries its effective date.
+
+🇳🇬 NIGERIA
+• USD: ₦1,381.51 (31 Dec; CBN NFEM) -0.40% vs 30 Dec
+• GBP: ₦1,755.07 (31 Dec; CBN published selling) -0.58% vs 30 Dec
+• EUR: ₦1,461.78 (31 Dec; CBN published selling) -0.72% vs 30 Dec
+
+Nigeria parallel-market observations (current-day early; not live opening quotes):
+• USD: Buy ₦1,480–1,495 | Sell ₦1,495–1,505 | AMB midpoint ₦1,493.75 | Parallel-buy premium +7.67%
+• GBP: Buy ₦1,870–1,875 | Sell ₦1,890–1,894 | AMB midpoint ₦1,882.25 | Parallel-buy premium +6.69%
+• EUR: Buy ₦1,545–1,562 | Sell ₦1,565–1,577 | AMB midpoint ₦1,562.25 | Parallel-buy premium +6.27%
+
+Aggregated from multiple independent market sources. Two indicative current-day early cash-market observations stamped 02:00 and 02:06 WAT on 1 Jan. The ranges preserve cross-source and location differences rather than force a single quote.
+
+🇬🇭 GHANA (31 Dec)
+US$1 = GH₵11.6030 | £1 = GH₵14.7167 | €1 = GH₵12.2420
+Bank of Ghana interbank mid-rates. USD/GHS -3.47% versus the 30 Dec reference.
+
+🇰🇪 KENYA (29 Dec)
+US$1 = KSh129.9962 | £1 = KSh165.3811 | €1 = KSh138.0040
+CBK commercial-banks’ average closing rates (not a standalone buy or sell quote).
+
+🇿🇦 SOUTH AFRICA (31 Dec)
+US$1 = R18.0266 | £1 = R22.8658 | €1 = R19.0649
+SARB weighted-average bank reference rates, effective 31 Dec; verified against HomePageRates. Not live.
+
+🇪🇬 EGYPT (31 Dec)
+US$1 = E£53.3089 | £1 = E£67.6811 | €1 = E£56.4142
+CBE Average Market Rate midpoints effective 31 Dec, the latest verified benchmark; carried forward for this edition with its true date.
+
+SOURCES & METHODOLOGY
+
+Official rates: latest available central-bank reference rates (CBN, Bank of Ghana, CBK, SARB, CBE), with effective dates indicated. Ghana and Egypt figures are midpoints of published buy/sell rates.
+
+Nigeria parallel-market rates: Aggregated from multiple independent market sources; current-day early observations are explicitly time-labeled and are not live opening quotes.
+
+Rates are indicative and may vary by source, location, transaction size and time. Informational only — not FX advice. The Flagship edition follows after verification.
+
+🔗 https://africamoneybrief.com/fx.html
+
+#AfricaMoneyBrief #FX #AfricanMarkets
