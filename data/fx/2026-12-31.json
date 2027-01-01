@@ -3,28 +3,13 @@
   "edition_id": "AMB-FX-2026-12-31",
   "date": "2026-12-31",
   "edition_type": "FX Flagship",
-<<<<<<< HEAD
-  "status": "PREPARED — NOT PUBLISHED",
-=======
   "status": "VALIDATED",
->>>>>>> origin/main
   "headline": "31 December Nigeria parallel-market observations with the latest verified official benchmarks and their effective dates.",
   "nigeria": {
     "USD": {
       "official_selling_rate": 1387.1127,
       "official_rate_date": "2026-12-30",
       "official_basis": "CBN selling rate (NFEM)",
-<<<<<<< HEAD
-      "parallel_buy_low": 1485,
-      "parallel_buy_high": 1487,
-      "parallel_sell_low": 1495,
-      "parallel_sell_high": 1502,
-      "premium_pct": 7.13,
-      "parallel_observation_count": 2,
-      "parallel_observation_label": "Two indicative 31 Dec observations: Source A stamped 11:06 WAT, Source B stamped 02:00 WAT (earlier snapshot; no newer second source retrievable); endpoints rounded to nearest naira",
-      "range_flag_acknowledged": false,
-      "range_flag_reason": "Buy and sell spans are well below the 1.5% review threshold; rounded extrema preserve cross-source dispersion."
-=======
       "parallel_buy_low": 1488,
       "parallel_buy_high": 1495,
       "parallel_sell_low": 1503,
@@ -33,23 +18,11 @@
       "parallel_observation_count": 2,
       "parallel_observation_label": "Two indicative 31 Dec observations at 11:46 and 12:00 WAT",
       "range_flag_acknowledged": false
->>>>>>> origin/main
     },
     "GBP": {
       "official_selling_rate": 1765.3783,
       "official_rate_date": "2026-12-30",
       "official_basis": "CBN published selling rate",
-<<<<<<< HEAD
-      "parallel_buy_low": 1886,
-      "parallel_buy_high": 1895,
-      "parallel_sell_low": 1905,
-      "parallel_sell_high": 1910,
-      "premium_pct": 7.09,
-      "parallel_observation_count": 2,
-      "parallel_observation_label": "Two indicative 31 Dec observations: Source A stamped 11:06 WAT, Source B stamped 02:00 WAT (earlier snapshot; no newer second source retrievable); endpoints rounded to nearest naira",
-      "range_flag_acknowledged": false,
-      "range_flag_reason": "Buy and sell spans are well below the 1.5% review threshold; rounded extrema preserve cross-source dispersion."
-=======
       "parallel_buy_low": 1870,
       "parallel_buy_high": 1888,
       "parallel_sell_low": 1890,
@@ -58,27 +31,11 @@
       "parallel_observation_count": 2,
       "parallel_observation_label": "Two indicative 31 Dec observations at 11:46 and 12:00 WAT",
       "range_flag_acknowledged": false
->>>>>>> origin/main
     },
     "EUR": {
       "official_selling_rate": 1472.4201,
       "official_rate_date": "2026-12-30",
       "official_basis": "CBN published selling rate",
-<<<<<<< HEAD
-      "parallel_buy_low": 1565,
-      "parallel_buy_high": 1573,
-      "parallel_sell_low": 1585,
-      "parallel_sell_high": 1589,
-      "premium_pct": 6.56,
-      "parallel_observation_count": 2,
-      "parallel_observation_label": "Two indicative 31 Dec observations: Source A stamped 11:06 WAT, Source B stamped 02:00 WAT (earlier snapshot; no newer second source retrievable); endpoints rounded to nearest naira",
-      "range_flag_acknowledged": false,
-      "range_flag_reason": "Buy and sell spans are well below the 1.5% review threshold; rounded extrema preserve cross-source dispersion."
-    }
-  },
-  "nigeria_note": "CBN benchmarks effective 30 Dec (latest published): volume-weighted NFEM for USD and published selling rates for GBP/EUR. Aggregated from multiple independent market sources. Two indicative 31 Dec observations (11:06 and 02:00 WAT); endpoints rounded to the nearest naira. Premium = (parallel buying midpoint ÷ official CBN benchmark − 1) × 100.",
-  "nigeria_market_note": "Two indicative 31 Dec observations per currency, stamped 11:06 WAT (Source A) and 02:00 WAT (Source B, earlier snapshot). Aggregated from multiple independent market sources. Endpoints rounded to the nearest naira. Indicative observations, not live executable prices.",
-=======
       "parallel_buy_low": 1545,
       "parallel_buy_high": 1575,
       "parallel_sell_low": 1565,
@@ -92,7 +49,6 @@
   },
   "nigeria_note": "Two indicative 31 Dec observations at 11:46 and 12:00 WAT. Aggregated from multiple independent market sources. CBN benchmarks dated 30 Dec: official volume-weighted NFEM for USD and published selling rates for GBP/EUR.",
   "nigeria_market_note": "Two indicative 31 Dec observations at 11:46 and 12:00 WAT. Aggregated from multiple independent market sources. EUR has a wider cross-source spread (₦30 on buy, ₦26 on sell); the range preserves both timings. These are not live executable quotes.",
->>>>>>> origin/main
   "markets": {
     "Ghana": {
       "symbol": "GH₵",
@@ -116,15 +72,6 @@
     },
     "South Africa": {
       "symbol": "R",
-<<<<<<< HEAD
-      "asof": "2026-12-30",
-      "rates": {
-        "USD": 17.949,
-        "GBP": 22.8186,
-        "EUR": 19.0439
-      },
-      "note": "CARRIED FORWARD: SARB HomePageRates weighted averages effective 30 Dec, validated 31 Dec 08:06 WAT; host not reachable from this session."
-=======
       "asof": "2026-12-31",
       "rates": {
         "USD": 18.0266,
@@ -132,7 +79,6 @@
         "EUR": 19.0649
       },
       "note": "SARB weighted-average bank reference rates effective 31 Dec, independently verified against HomePageRates."
->>>>>>> origin/main
     },
     "Egypt": {
       "symbol": "E£",
@@ -142,18 +88,6 @@
         "GBP": 68.0295,
         "EUR": 56.7843
       },
-<<<<<<< HEAD
-      "note": "CARRIED FORWARD: CBE Average Market Rate midpoints effective 30 Dec (USD 53.4217/53.5217, GBP 67.8669/68.1920, EUR 56.6590/56.9096), validated 31 Dec; direct CBE page rejected access."
-    }
-  },
-  "markets_note": "Official references: BoG interbank mid-rates (30 Dec); CBK commercial-banks’ average closing rates (29 Dec, latest published; not standalone buy or sell quotes); SARB weighted-average bank rates (30 Dec, carried forward); CBE Average Market Rate midpoints (30 Dec, carried forward). All are dated benchmarks, not live quotes.",
-  "verified_at_wat": "2026-12-31T11:34:51+01:00",
-  "nigeria_market_note_short": "2 observations: 02:00 & 11:06 WAT · verified 11:34 WAT",
-  "method": "premium_pct = (parallel buying midpoint / official CBN benchmark - 1) x 100",
-  "parallel_source": "Aggregated from multiple independent market sources.",
-  "official_sources": "Central Bank of Nigeria and national official reference tables"
-}
-=======
       "note": "CARRIED FORWARD from the latest verified CBE Average Market Rate table, effective 30 Dec (buy/sell USD 53.4217/53.5217, GBP 67.8669/68.1920, EUR 56.6590/56.9096). No later official table verified."
     }
   },
@@ -164,4 +98,3 @@
   "parallel_source": "Aggregated from multiple independent market sources.",
   "official_sources": "Central Bank of Nigeria and national official reference tables"
 }
->>>>>>> origin/main
