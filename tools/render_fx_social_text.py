@@ -287,7 +287,10 @@ def render_early(data):
 
     gh = baseline("Ghana")
     gh_move = pct(m["Ghana"]["rates"]["USD"], gh["rates"]["USD"]) if gh else 0
-    lines += row("Ghana", "🇬🇭", "GH₵", f"Bank of Ghana interbank mid-rates; the cedi was {'unchanged' if round(gh_move, 2) == 0 else ('firmer' if gh_move < 0 else 'softer') + f' by {abs(gh_move):.2f}%'} against the US dollar versus the {date_label(gh['asof'])} reference.")
+    gh_note = "Bank of Ghana interbank mid-rates."
+    if gh:
+        gh_note += f" USD/GHS {gh_move:+.2f}% versus the {date_label(gh['asof'])} reference."
+    lines += row("Ghana", "🇬🇭", "GH₵", gh_note)
     lines += row("Kenya", "🇰🇪", "KSh", "CBK commercial-banks’ average closing rates (not a standalone buy or sell quote)." + move("Kenya", "KES"))
     lines += row("South Africa", "🇿🇦", "R", m["South Africa"].get("note") or f"SARB weighted-average bank rates at about 10:30 on {date_label(m['South Africa']['asof'])}; reverified through HomePageRates." + move("South Africa", "ZAR"))
     lines += row("Egypt", "🇪🇬", "E£", m["Egypt"].get("note") or "CBE buy/sell mid-rates." + move("Egypt", "EGP"))
